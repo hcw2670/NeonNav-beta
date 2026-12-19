@@ -3,7 +3,7 @@
 **Neon, game-style navigation for Android Auto.** Real turn-by-turn directions on a glowing night map, made to feel like driving through a video game. Free, no account, no ads.
 
 - **Neon map** with 3D buildings, NeonNav's own business icons and a game-style font
-- **Turn-by-turn voice** (in English) that sounds like a person, plus speed limits and lane hints
+- **Natural voices:** 10 voices (in English) that sound like a real person, made right on your phone so they work with no signal, plus speed limits and lane hints
 - **Live traffic** in orange and red right on your route (with a free TomTom key)
 - **Live weather radar** from the National Weather Service in the US and RainViewer everywhere else, and it can stay on while you drive
 - **Works outside the US:** km/h or mph, speed signs that match the country, and roundabouts that go the right way in left-side countries like Australia and the UK
@@ -13,7 +13,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.8.1**
+**Latest version: 3.9**
 
 ## Download
 
@@ -86,16 +86,18 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 ## Troubleshooting
 
 - **NeonNav doesn't show up in Android Auto:** open NeonNav and go to Settings → **Setup check**. If Android Auto shows ✘, reinstall the same file through UnknownAuto.
+- **The voice still sounds robotic:** the natural voices download once (about 145 MB). Until then NeonNav uses your phone's voice. Check the download in Settings → **Voice**. If you chose Wi-Fi only, connect to Wi-Fi and give it a few minutes.
 - **UnknownAuto says Shizuku isn't running (after a restart or Wi-Fi change):** turn Wireless debugging back on and tap **Start** in Shizuku. You don't need a new code.
 - **Pairing is stuck on "Searching":** keep the pairing code screen open while you type the code, and make sure Wi-Fi is on. On some phones, set Shizuku's battery use to **No restrictions**.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.8.1
+## What's new in 3.9
 
-- **Quicker update alerts**: NeonNav now looks for a new version every time you open it, so the alert shows up soon after an update comes out. You can also tap Check for updates in Settings any time.
+- **Natural voices**: Directions can now be read by one of 10 new voices that sound like a real person instead of a robot. Pick one in the window that opens next, or any time in Settings → Voice. Tap ▶ to hear each one first.
+- **Downloads once, works offline**: The voices download one time (about 145 MB, on Wi-Fi if you like) and then work with no signal. Until the download finishes, you'll hear your phone's voice.
 
-**Earlier:** 3.8: km/h and kilometers, Local speed signs, Left-side driving, Radar outside the US, 24-hour clock · 3.7.5: Update alerts
+**Earlier:** 3.8.1: Quicker update alerts · 3.8: km/h and kilometers, Local speed signs, Left-side driving, Radar outside the US, 24-hour clock
 
 ## Found a bug?
 
@@ -106,7 +108,7 @@ The report has your NeonNav version, phone model and any crash details. It doesn
 
 ## Privacy
 
-There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
+There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
 
 ## Uninstalling
 
