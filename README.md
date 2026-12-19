@@ -18,6 +18,10 @@
 
 This link always gets the newest version.
 
+> **New here?** Don't install it by tapping the file, or Android Auto will hide it. Follow the [install steps](#install-one-time-about-10-minutes) below. It's a one-time setup.
+
+**What you need:** an Android phone with Android 11 or newer, a car or head unit with Android Auto (wired or wireless), and Wi-Fi for the one-time setup. Do the setup while parked.
+
 ## Why the extra apps?
 
 - **Android Auto hides apps that didn't come from the Play Store.** It only runs navigation apps it thinks were installed from Google Play. NeonNav is a beta that isn't on the Play Store, so a normal install gets hidden in the car.
@@ -28,15 +32,18 @@ This link always gets the newest version.
 
 ## Install (one time, about 10 minutes)
 
-You need an Android phone with **Android 11 or newer** and Wi-Fi.
+Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
 On your phone, tap **[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
-Android Auto only runs navigation apps it thinks came from the Play Store. **UnknownAuto** is a free, open-source tool that installs NeonNav that way.
+UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
 
-Open **[UnknownAuto's download page](https://github.com/GitMag/UnknownAuto/releases/latest)**, download the UnknownAuto `.apk` and install it. Allow it to install unknown apps when it asks.
+1. Open **[UnknownAuto's download page](https://github.com/GitMag/UnknownAuto/releases/latest)**.
+2. Under **Assets**, tap the file ending in **.apk** (for example `UnknownAuto-1.3.apk`). Skip the "Source code" files.
+3. Open the downloaded file and install it. If your phone asks, allow installs from your browser. If Play Protect warns you, tap **More details → Install anyway**.
+4. Open UnknownAuto and allow it to install unknown apps when it asks.
 
 ### 3. Set up Shizuku (UnknownAuto needs it)
 1. In UnknownAuto, tap **Install Shizuku** (or get Shizuku from the Play Store).
@@ -68,7 +75,8 @@ Use the same download link; it always has the newest version. Install it through
 - **NeonNav doesn't show up in Android Auto:** open NeonNav and go to Settings → **Setup check**. If Android Auto shows ✘, reinstall the same file through UnknownAuto.
 - **UnknownAuto says Shizuku isn't running (after a restart or Wi-Fi change):** turn Wireless debugging back on and tap **Start** in Shizuku. You don't need a new code.
 - **Pairing is stuck on "Searching":** keep the pairing code screen open while you type the code, and make sure Wi-Fi is on. On some phones, set Shizuku's battery use to **No restrictions**.
-- **Install fails:** uninstall the old NeonNav first, then install again through UnknownAuto.
+- **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
+- **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
 ## What's new in 3.7.2
 
@@ -77,4 +85,15 @@ Use the same download link; it always has the newest version. Install it through
 
 ## Found a bug?
 
-In NeonNav, go to Settings, then **Report a bug**, then **Copy**, and send it along with what happened.
+1. In NeonNav, go to **Settings → Report a bug → Copy**.
+2. Paste it in a message to whoever shared NeonNav with you, and say what happened. If you have a GitHub account, you can [open an issue](https://github.com/hcw2670/NeonNav-beta/issues/new) here instead.
+
+The report has your NeonNav version, phone model and any crash details. It doesn't include your location or saved places.
+
+## Privacy
+
+There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key.
+
+## Uninstalling
+
+Uninstall NeonNav like any other app. If you're done with UnknownAuto and Shizuku too, uninstall them and turn off **Developer options** in your phone's Settings.
