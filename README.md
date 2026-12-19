@@ -105,7 +105,7 @@ The report has your NeonNav version, phone model and any crash details. It doesn
 
 ## Privacy
 
-There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key.
+There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. Every few hours NeonNav also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
 
 ## Uninstalling
 
