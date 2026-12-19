@@ -6,7 +6,7 @@ A neon, game-style navigation app for Android Auto.
 
 ## Download
 
-**[Download NeonNav-beta.apk](https://github.com/hcw2670/neonnav-beta/raw/main/NeonNav-beta.apk)**
+**[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**
 
 This link always gets the newest version.
 
