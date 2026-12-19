@@ -1,0 +1,58 @@
+# NeonNav privacy policy
+
+Effective December 19, 2026. Contact: neonnavsupport@gmail.com
+
+This policy covers NeonNav from Google Play. NeonNav is a navigation app for phones and Android Auto. There's no account, and NeonNav has no servers of its own that store information about you.
+
+## Your location
+
+NeonNav uses your phone's location to show where you are, give directions and reroute you. To plan routes and fetch map information, it sends locations (where you are, where you're going and points along the route) to these services, which work on NeonNav's behalf:
+
+- Stadia Maps: routes, speed limits, search and parking
+- OpenFreeMap: map tiles
+- Open-Meteo: weather along your route
+- Rainbow Weather: the weather radar outside the US
+- US National Weather Service: radar and weather alerts in the US
+- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras
+- Missouri Department of Transportation: road conditions in Missouri
+- TomTom: live traffic, only if you add your own TomTom key
+
+These services also see your phone's IP address, as any website does. NeonNav never sells your location.
+
+## Ads
+
+The free version shows ads from Google AdMob on the phone. AdMob collects your IP address (which suggests a general area), your phone's advertising ID, how you interact with ads, and diagnostic information, and uses them for advertising, analytics and fraud prevention. In the EU, UK and Switzerland, NeonNav asks for your consent first, and you can change your choice any time in Settings → Ad privacy choices. You can reset or delete your advertising ID in your phone's settings. Plus, Pro and Lifetime have no ads. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+## Purchases
+
+Google Play handles all payments. NeonNav only learns which plan you have, never your card details.
+
+## Voices
+
+If you pick a natural voice, NeonNav downloads the voice files once from Hugging Face (or GitHub as a backup). Directions are then spoken entirely on your phone.
+
+## Kept on your phone
+
+Your settings, saved places, recent destinations, parking spot, downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
+
+## Bug reports
+
+Only if you choose to send one, your email app sends us NeonNav's version, your phone model, your Android version and any crash details. It doesn't include your location or saved places. We use reports only to fix problems, and will delete yours if you ask.
+
+## Children
+
+NeonNav is meant for drivers and isn't directed at children.
+
+## Security
+
+NeonNav connects to these services over encrypted connections (HTTPS).
+
+## Your choices
+
+Email neonnavsupport@gmail.com to ask what we hold about you (usually nothing beyond a bug report email) or to have it deleted.
+
+## Changes
+
+If this policy changes, the new version will be posted at this same link with a new effective date.
+
+The beta version from this GitHub page works differently; see the Privacy section of the [README](README.md).
