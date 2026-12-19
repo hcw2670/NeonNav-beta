@@ -10,7 +10,7 @@
 - **Quick Go:** press and hold the map to start driving there
 - **Demo drive:** watch the map drive a route by itself while parked
 
-**Latest version: 3.7.3**
+**Latest version: 3.7.4**
 
 ## Download
 
@@ -78,10 +78,11 @@ Use the same download link; it always has the newest version. Install it through
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.7.3
+## What's new in 3.7.4
 
-- **Route shields**: interstates, US highways and state routes now show their shields on the map in NeonNav's colors, with a pink stripe on interstates, so you can tell the roads apart at a glance.
-- **From 3.7.2**: the setup check and **Report a bug** in Settings.
+- **What's new window**: After each update, NeonNav shows what changed, like this.
+
+**Earlier:** 3.7.3: Route shields · 3.7.2: Setup check, Report a bug
 
 ## Found a bug?
 
