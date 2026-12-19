@@ -18,6 +18,14 @@
 
 This link always gets the newest version.
 
+## Why the extra apps?
+
+- **Android Auto hides apps that didn't come from the Play Store.** It only runs navigation apps it thinks were installed from Google Play. NeonNav is a beta that isn't on the Play Store, so a normal install gets hidden in the car.
+- **UnknownAuto fixes that.** It installs NeonNav and marks it as coming from the Play Store, so Android Auto accepts it. It's free and open source.
+- **Shizuku is what lets UnknownAuto do that.** Regular apps aren't allowed to set that mark. Shizuku gives UnknownAuto the same install permission a computer would have through a USB cable, using Wireless debugging on your phone instead. No computer and no rooting needed.
+- **You set it up once.** After a phone restart, Shizuku just needs a tap on Start again.
+- **NeonNav doesn't need either app to run.** They're only used to install it. Keep them around for installing updates.
+
 ## Install (one time, about 10 minutes)
 
 You need an Android phone with **Android 11 or newer** and Wi-Fi.
