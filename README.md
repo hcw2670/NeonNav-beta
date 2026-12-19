@@ -73,7 +73,7 @@ Connect to Android Auto and open NeonNav from the app list. If you don't see it,
 Already set up? Updating takes about 2 minutes, and your settings and saved places stay.
 
 1. **Download the new version.** Tap **[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**, the same link as before. If you just heard about an update and still get the old one, wait a few minutes and try again.
-2. **Make sure Shizuku is running.** Open Shizuku. If it doesn't say it's running (it stops after a phone restart), go to **Settings → Developer options → Wireless debugging**, turn it on, then go back to Shizuku and tap **Start**. You don't need a new pairing code.
+2. **Restarted your phone since your last install? Restart Shizuku.** If not, skip this step. Shizuku keeps running until the phone restarts (or sometimes when you switch Wi-Fi networks). To restart it, go to **Settings → Developer options → Wireless debugging**, turn it on, then open Shizuku and tap **Start**. You don't need a new pairing code.
 3. **Install the update with UnknownAuto.** Open UnknownAuto, tap **Load APK…** and pick the NeonNav file you just downloaded. Your phone may have named it `NeonNav-beta (1).apk` or similar, so pick the newest one. Check that UnknownAuto shows the new version number, then tap **Install** and confirm.
 4. **Look for the green ✔.**
 5. **Open NeonNav.** A **What's new** window shows what changed.
