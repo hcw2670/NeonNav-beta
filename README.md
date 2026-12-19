@@ -10,7 +10,7 @@
 - **Quick Go:** press and hold the map to start driving there
 - **Demo drive:** watch the map drive a route by itself while parked
 
-**Latest version: 3.7.2**
+**Latest version: 3.7.3**
 
 ## Download
 
@@ -78,10 +78,10 @@ Use the same download link; it always has the newest version. Install it through
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.7.2
+## What's new in 3.7.3
 
-- **Setup check**: tells you if anything's off (location, notifications, or whether Android Auto will show it), with a button to fix each one. It's also in Settings.
-- **Report a bug**: Settings, then Report a bug, then Copy. It grabs your version, phone and any crash details.
+- **Route shields**: interstates, US highways and state routes now show their shields on the map in NeonNav's colors, with a pink stripe on interstates, so you can tell the roads apart at a glance.
+- **From 3.7.2**: the setup check and **Report a bug** in Settings.
 
 ## Found a bug?
 
