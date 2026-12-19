@@ -80,7 +80,7 @@ Use the same download link; it always has the newest version. Install it through
 
 ## What's new in 3.7.4
 
-- **What's new window**: After each update, NeonNav shows what changed, like this.
+- **What's new window**: The first time you open NeonNav after an update, it shows a short list of what changed.
 
 **Earlier:** 3.7.3: Route shields · 3.7.2: Setup check, Report a bug
 
