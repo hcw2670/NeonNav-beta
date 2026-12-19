@@ -3,16 +3,17 @@
 **Neon, game-style navigation for Android Auto.** Real turn-by-turn directions on a glowing night map, made to feel like driving through a video game. Free, no account, no ads.
 
 - **Neon map** with 3D buildings, NeonNav's own business icons and a game-style font
-- **Turn-by-turn voice** that sounds like a person, plus speed limits and lane hints
+- **Turn-by-turn voice** (in English) that sounds like a person, plus speed limits and lane hints
 - **Live traffic** in orange and red right on your route (with a free TomTom key)
-- **Live weather radar** from the National Weather Service, and it can stay on while you drive
+- **Live weather radar** from the National Weather Service in the US and RainViewer everywhere else, and it can stay on while you drive
+- **Works outside the US:** km/h or mph, speed signs that match the country, and roundabouts that go the right way in left-side countries like Australia and the UK
 - **Your car's screens:** the main Android Auto screen, and the one behind the steering wheel in cars that support it
 - **Quick Go:** press and hold the map to start driving there
 - **Demo drive:** watch the map drive a route by itself while parked
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.7.5**
+**Latest version: 3.8**
 
 ## Download
 
@@ -90,11 +91,15 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.7.5
+## What's new in 3.8
 
-- **Update alerts**: NeonNav tells you when a new version is ready. Tap How to update to go straight to the update steps.
+- **km/h and kilometers**: Outside the US and UK, NeonNav now uses km/h, meters and kilometers on the map, the truck screen and the voice. You can pick mph or km/h yourself in Settings, under Units.
+- **Local speed signs**: The speed limit sign looks like the ones where you're driving: the round red ring in most countries, SPEED LIMIT in the US, MAXIMUM in Canada.
+- **Left-side driving**: In Australia, the UK and other left-side countries, roundabout and U-turn arrows go the right way. In the US, the roundabout arrow now circles the correct way too.
+- **Radar outside the US**: Weather radar now works worldwide, from RainViewer. In the US it still comes from the National Weather Service.
+- **24-hour clock**: Arrival times, radar times and ETA texts follow your phone's 12- or 24-hour clock setting.
 
-**Earlier:** 3.7.4: What's new window · 3.7.3: Route shields
+**Earlier:** 3.7.5: Update alerts · 3.7.4: What's new window
 
 ## Found a bug?
 
