@@ -18,14 +18,49 @@
 
 This link always gets the newest version.
 
-## Install
+## Install (one time, about 10 minutes)
 
-1. Download the file above on your Android phone (Android 11 or newer). Don't tap it to install.
-2. Get [UnknownAuto](https://github.com/GitMag/UnknownAuto/releases/latest) and set up Shizuku (one time). UnknownAuto is a free tool that installs NeonNav so Android Auto shows it.
-3. In UnknownAuto, tap **Load APK...**, pick `NeonNav-beta.apk` and tap **Install**.
-4. Open NeonNav. A setup check pops up; everything should be ✔.
+You need an Android phone with **Android 11 or newer** and Wi-Fi.
 
-Updates install the same way, over the old version, and your settings stay.
+### 1. Download NeonNav
+On your phone, tap **[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**. Don't tap the file to install it yet.
+
+### 2. Get UnknownAuto
+Android Auto only runs navigation apps it thinks came from the Play Store. **UnknownAuto** is a free, open-source tool that installs NeonNav that way.
+
+Open **[UnknownAuto's download page](https://github.com/GitMag/UnknownAuto/releases/latest)**, download the UnknownAuto `.apk` and install it. Allow it to install unknown apps when it asks.
+
+### 3. Set up Shizuku (UnknownAuto needs it)
+1. In UnknownAuto, tap **Install Shizuku** (or get Shizuku from the Play Store).
+2. Turn on Developer options: go to **Settings → About phone** and tap **Build number** 7 times. On Samsung it's **About phone → Software information**.
+3. Make sure you're on **Wi-Fi**.
+4. Open Shizuku. Under **Start via Wireless debugging**, tap **Pairing** and allow notifications.
+5. Go to **Settings → Developer options → Wireless debugging**. Turn it on, then tap **Pair device with pairing code**. Leave the 6-digit code on screen.
+6. Pull down your notifications, tap Shizuku's **Enter pairing code**, and type the 6 digits.
+7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
+
+### 4. Install NeonNav with UnknownAuto
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-beta.apk` (usually in Downloads).
+2. Tap **Install** and confirm.
+3. If Play Protect asks, tap **More details → Install without scanning**.
+4. You want the green **✔** banner.
+
+### 5. Open NeonNav
+Allow location and notifications. A **setup check** pops up. Everything should be ✔, and anything with a ✘ has a button to fix it. Live traffic is optional and needs a free [TomTom key](https://developer.tomtom.com), pasted in Settings under Traffic.
+
+### 6. Drive
+Connect to Android Auto and open NeonNav from the app list. If you don't see it, go to Android Auto's settings → **Customize launcher**. Try pressing and holding the map to start driving somewhere right away, and the radar button.
+
+## Updating
+
+Use the same download link; it always has the newest version. Install it through **UnknownAuto** the same way (not by tapping the file), and your settings stay.
+
+## Troubleshooting
+
+- **NeonNav doesn't show up in Android Auto:** open NeonNav and go to Settings → **Setup check**. If Android Auto shows ✘, reinstall the same file through UnknownAuto.
+- **UnknownAuto says Shizuku isn't running (after a restart or Wi-Fi change):** turn Wireless debugging back on and tap **Start** in Shizuku. You don't need a new code.
+- **Pairing is stuck on "Searching":** keep the pairing code screen open while you type the code, and make sure Wi-Fi is on. On some phones, set Shizuku's battery use to **No restrictions**.
+- **Install fails:** uninstall the old NeonNav first, then install again through UnknownAuto.
 
 ## What's new in 3.7.2
 
