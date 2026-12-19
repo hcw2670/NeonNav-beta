@@ -13,11 +13,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.11.2**
+**Latest version: 3.11.3**
 
 ## Download
 
-**[Download NeonNav-3.11.2.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.2.apk)**
+**[Download NeonNav-3.11.3.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.3.apk)**
 
 This link always gets the newest version.
 
@@ -38,7 +38,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.11.2.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.2.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.11.3.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.3.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -58,7 +58,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.11.2.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.11.3.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -73,7 +73,7 @@ Connect to Android Auto and open NeonNav from the app list. If you don't see it,
 
 Already set up? Updating takes about 2 minutes, and your settings and saved places stay. NeonNav tells you when a new version is out, or you can tap **Check for updates** in its Settings.
 
-1. **Download the new version.** Tap **[Download NeonNav-3.11.2.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.2.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
+1. **Download the new version.** Tap **[Download NeonNav-3.11.3.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.3.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
 2. **Restarted your phone since your last install? Restart Shizuku.** If not, skip this step. Shizuku keeps running until the phone restarts (or sometimes when you switch Wi-Fi networks). To restart it, go to **Settings → Developer options → Wireless debugging**, turn it on, then open Shizuku and tap **Start**. You don't need a new pairing code.
 3. **Install the update with UnknownAuto.** Open UnknownAuto, tap **Load APK…** and pick the file with the **newest version number** in its name. An older file, such as `NeonNav-beta.apk`, installs the old version again, and NeonNav will keep asking you to update. Check that UnknownAuto shows the new version number, then tap **Install** and confirm.
 4. **Look for the green ✔.**
@@ -92,11 +92,15 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.11.2
+## What's new in 3.11.3
 
-- **Speaker button crash fixed**: Tapping the speaker button to switch to "fewer prompts" closed NeonNav. It now switches between everything, fewer prompts, warnings only and off like it should.
+- **A sharper, more consistent look**: Settings, the voice picker and every other pop-up now use NeonNav's own dark navy and pink style, so they look the same on every phone.
+- **Cleaner search bar and buttons**: The search bar, Home and Work buttons, cards and round map buttons are now solid, so city names on the map no longer show through them.
+- **Better on foldables and tablets**: On a wide screen the search bar and cards stay phone-sized and centered instead of stretching edge to edge.
+- **Map runs to the bottom edge**: The grey strip along the bottom of the screen is gone.
+- **Richer day map**: The Day theme has stronger colors: violet highways, cyan water and mint parks. All themes now show state and country lines when you zoom far out.
 
-**Earlier:** 3.11.1: Speeding chime slider, Faster long routes, Demo drive keeps your location private · 3.11: Bug reports by email, Says store names right, Fixes
+**Earlier:** 3.11.2: Speaker button crash fixed · 3.11.1: Speeding chime slider, Faster long routes, Demo drive keeps your location private
 
 ## Found a bug?
 
