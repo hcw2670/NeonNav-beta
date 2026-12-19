@@ -13,7 +13,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.10**
+**Latest version: 3.11**
 
 ## Download
 
@@ -92,23 +92,26 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.10
+## What's new in 3.11
 
-- **Speed camera alerts**: NeonNav now warns you before fixed speed cameras on your route and shows them on the map, using cameras mapped on OpenStreetMap. Turn it off in Settings. It stays off in countries where the law doesn't allow camera warnings, like Germany, France and Switzerland.
-- **Zoom that sticks**: Pinch the map while it's following you and it stays at that zoom, even next time you open the app. Works on the truck screen too. Settings has a reset.
+- **Bug reports by email**: Settings → Report a bug now opens your email app with the details already filled in. Just say what happened and tap Send. If NeonNav ever closes by itself, you'll get a Send report button the next time you open it.
+- **Says store names right**: The natural voices now say names like Lowe's, Meijer, Hy-Vee, Buc-ee's and Chick-fil-A the way people do, and no longer stumble over names written in ALL CAPS.
+- **Fixes**: The Settings shortcuts to your phone's notification and permission screens no longer close NeonNav on phones that don't have them. Settings and alerts now say "vehicle", since NeonNav works in any car with Android Auto.
 
-**Earlier:** 3.9.2: Glowing skyline, Neon highways · 3.9.1: Easier-to-find Settings, Crash fix
+**Earlier:** 3.10: Speed camera alerts, Zoom that sticks · 3.9.2: Glowing skyline, Neon highways
 
 ## Found a bug?
 
-1. In NeonNav, go to **Settings → Report a bug → Copy**.
-2. Paste it in a message to whoever shared NeonNav with you, and say what happened. If you have a GitHub account, you can [open an issue](https://github.com/hcw2670/NeonNav-beta/issues/new) here instead.
+1. In NeonNav, go to **Settings → Report a bug**.
+2. Your email app opens with the details already filled in. Say what happened at the top and tap Send.
+
+If NeonNav ever closes by itself, the next time you open it you'll get a **Send report** button that does the same. You can also email **neonnavsupport@gmail.com** directly.
 
 The report has your NeonNav version, phone model and any crash details. It doesn't include your location or saved places.
 
 ## Privacy
 
-There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
+There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
 
 ## Uninstalling
 
