@@ -13,11 +13,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.11**
+**Latest version: 3.11.1**
 
 ## Download
 
-**[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**
+**[Download NeonNav-3.11.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.1.apk)**
 
 This link always gets the newest version.
 
@@ -38,7 +38,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.11.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.1.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -58,7 +58,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-beta.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.11.1.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -73,9 +73,9 @@ Connect to Android Auto and open NeonNav from the app list. If you don't see it,
 
 Already set up? Updating takes about 2 minutes, and your settings and saved places stay. NeonNav tells you when a new version is out, or you can tap **Check for updates** in its Settings.
 
-1. **Download the new version.** Tap **[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**, the same link as before. If you just heard about an update and still get the old one, wait a few minutes and try again.
+1. **Download the new version.** Tap **[Download NeonNav-3.11.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.1.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
 2. **Restarted your phone since your last install? Restart Shizuku.** If not, skip this step. Shizuku keeps running until the phone restarts (or sometimes when you switch Wi-Fi networks). To restart it, go to **Settings → Developer options → Wireless debugging**, turn it on, then open Shizuku and tap **Start**. You don't need a new pairing code.
-3. **Install the update with UnknownAuto.** Open UnknownAuto, tap **Load APK…** and pick the NeonNav file you just downloaded. Your phone may have named it `NeonNav-beta (1).apk` or similar, so pick the newest one. Check that UnknownAuto shows the new version number, then tap **Install** and confirm.
+3. **Install the update with UnknownAuto.** Open UnknownAuto, tap **Load APK…** and pick the file with the **newest version number** in its name. An older file, such as `NeonNav-beta.apk`, installs the old version again, and NeonNav will keep asking you to update. Check that UnknownAuto shows the new version number, then tap **Install** and confirm.
 4. **Look for the green ✔.**
 5. **Open NeonNav.** A **What's new** window shows what changed.
 
@@ -92,13 +92,13 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.11
+## What's new in 3.11.1
 
-- **Bug reports by email**: Settings → Report a bug now opens your email app with the details already filled in. Just say what happened and tap Send. If NeonNav ever closes by itself, you'll get a Send report button the next time you open it.
-- **Says store names right**: The natural voices now say names like Lowe's, Meijer, Hy-Vee, Buc-ee's and Chick-fil-A the way people do, and no longer stumble over names written in ALL CAPS.
-- **Fixes**: The Settings shortcuts to your phone's notification and permission screens no longer close NeonNav on phones that don't have them. Settings and alerts now say "vehicle", since NeonNav works in any car with Android Auto.
+- **Speeding chime slider**: Pick exactly when the speeding chime sounds, anywhere from 1 to 20 mph (or km/h) over the limit, with a slider in Settings. Slide all the way left to turn it off.
+- **Faster long routes**: On long trips, NeonNav now shows the best route as soon as it's found and adds the other route choices a moment later.
+- **Demo drive keeps your location private**: Pick a destination more than 10 miles (16 km) away and Demo drive starts near the destination instead of where you are, so you can film or screenshot it without showing your location.
 
-**Earlier:** 3.10: Speed camera alerts, Zoom that sticks · 3.9.2: Glowing skyline, Neon highways
+**Earlier:** 3.11: Bug reports by email, Says store names right, Fixes · 3.10: Speed camera alerts, Zoom that sticks
 
 ## Found a bug?
 
