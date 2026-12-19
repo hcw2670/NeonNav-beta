@@ -13,7 +13,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.9**
+**Latest version: 3.9.1**
 
 ## Download
 
@@ -92,12 +92,12 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.9
+## What's new in 3.9.1
 
-- **Natural voices**: Directions can now be read by one of 10 new voices that sound like a real person instead of a robot. Pick one in the window that opens next, or any time in Settings → Voice. Tap ▶ to hear each one first.
-- **Downloads once, works offline**: The voices download one time (about 145 MB, on Wi-Fi if you like) and then work with no signal. Until the download finishes, you'll hear your phone's voice.
+- **Easier-to-find Settings**: The Settings button (top of the buttons on the right) is now a bright white gear, so it doesn't get mistaken for a brightness control.
+- **Crash fix**: Pressing and holding the map right where you are no longer closes NeonNav. It now tells you you're already there.
 
-**Earlier:** 3.8.1: Quicker update alerts · 3.8: km/h and kilometers, Local speed signs, Left-side driving, Radar outside the US, 24-hour clock
+**Earlier:** 3.9: Natural voices, Downloads once, works offline · 3.8.1: Quicker update alerts
 
 ## Found a bug?
 
