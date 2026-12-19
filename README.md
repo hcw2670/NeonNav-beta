@@ -12,7 +12,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.7.4**
+**Latest version: 3.7.5**
 
 ## Download
 
@@ -90,11 +90,11 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.7.4
+## What's new in 3.7.5
 
-- **What's new window**: The first time you open NeonNav after an update, it shows a short list of what changed.
+- **Update alerts**: NeonNav tells you when a new version is ready. Tap How to update to go straight to the update steps.
 
-**Earlier:** 3.7.3: Route shields · 3.7.2: Setup check, Report a bug
+**Earlier:** 3.7.4: What's new window · 3.7.3: Route shields
 
 ## Found a bug?
 
