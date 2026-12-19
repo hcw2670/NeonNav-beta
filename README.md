@@ -13,7 +13,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.8**
+**Latest version: 3.8.1**
 
 ## Download
 
@@ -71,7 +71,7 @@ Connect to Android Auto and open NeonNav from the app list. If you don't see it,
 
 ## Updating
 
-Already set up? Updating takes about 2 minutes, and your settings and saved places stay.
+Already set up? Updating takes about 2 minutes, and your settings and saved places stay. NeonNav tells you when a new version is out, or you can tap **Check for updates** in its Settings.
 
 1. **Download the new version.** Tap **[Download NeonNav-beta.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-beta.apk)**, the same link as before. If you just heard about an update and still get the old one, wait a few minutes and try again.
 2. **Restarted your phone since your last install? Restart Shizuku.** If not, skip this step. Shizuku keeps running until the phone restarts (or sometimes when you switch Wi-Fi networks). To restart it, go to **Settings → Developer options → Wireless debugging**, turn it on, then open Shizuku and tap **Start**. You don't need a new pairing code.
@@ -91,15 +91,11 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.8
+## What's new in 3.8.1
 
-- **km/h and kilometers**: Outside the US and UK, NeonNav now uses km/h, meters and kilometers on the map, the truck screen and the voice. You can pick mph or km/h yourself in Settings, under Units.
-- **Local speed signs**: The speed limit sign looks like the ones where you're driving: the round red ring in most countries, SPEED LIMIT in the US, MAXIMUM in Canada.
-- **Left-side driving**: In Australia, the UK and other left-side countries, roundabout and U-turn arrows go the right way. In the US, the roundabout arrow now circles the correct way too.
-- **Radar outside the US**: Weather radar now works worldwide, from RainViewer. In the US it still comes from the National Weather Service.
-- **24-hour clock**: Arrival times, radar times and ETA texts follow your phone's 12- or 24-hour clock setting.
+- **Quicker update alerts**: NeonNav now looks for a new version every time you open it, so the alert shows up soon after an update comes out. You can also tap Check for updates in Settings any time.
 
-**Earlier:** 3.7.5: Update alerts · 3.7.4: What's new window
+**Earlier:** 3.8: km/h and kilometers, Local speed signs, Left-side driving, Radar outside the US, 24-hour clock · 3.7.5: Update alerts
 
 ## Found a bug?
 
@@ -110,7 +106,7 @@ The report has your NeonNav version, phone model and any crash details. It doesn
 
 ## Privacy
 
-There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. Every few hours NeonNav also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
+There's no account and nothing is sent to the developer. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you.
 
 ## Uninstalling
 
