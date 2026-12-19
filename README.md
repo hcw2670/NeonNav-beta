@@ -1,6 +1,14 @@
 # NeonNav beta
 
-A neon, game-style navigation app for Android Auto.
+**Neon, game-style navigation for Android Auto.** Real turn-by-turn directions on a glowing night map, made to feel like driving through a video game. Free, no account, no ads.
+
+- **Neon map** with 3D buildings, NeonNav's own business icons and a game-style font
+- **Turn-by-turn voice** that sounds like a person, plus speed limits and lane hints
+- **Live traffic** in orange and red right on your route (with a free TomTom key)
+- **Live weather radar** from the National Weather Service, and it can stay on while you drive
+- **Your car's screens:** the main Android Auto screen, and the one behind the steering wheel in cars that support it
+- **Quick Go:** press and hold the map to start driving there
+- **Demo drive:** watch the map drive a route by itself while parked
 
 **Latest version: 3.7.2**
 
