@@ -13,7 +13,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.9.2**
+**Latest version: 3.10**
 
 ## Download
 
@@ -92,12 +92,12 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.9.2
+## What's new in 3.10
 
-- **Glowing skyline**: Taller buildings light up brighter at the top, so the city skyline stands out as you drive.
-- **Neon highways**: Highways and main roads have a soft glow in each theme's colors. Battery saver and cool-down turn it off.
+- **Speed camera alerts**: NeonNav now warns you before fixed speed cameras on your route and shows them on the map, using cameras mapped on OpenStreetMap. Turn it off in Settings. It stays off in countries where the law doesn't allow camera warnings, like Germany, France and Switzerland.
+- **Zoom that sticks**: Pinch the map while it's following you and it stays at that zoom, even next time you open the app. Works on the truck screen too. Settings has a reset.
 
-**Earlier:** 3.9.1: Easier-to-find Settings, Crash fix · 3.9: Natural voices, Downloads once, works offline
+**Earlier:** 3.9.2: Glowing skyline, Neon highways · 3.9.1: Easier-to-find Settings, Crash fix
 
 ## Found a bug?
 
