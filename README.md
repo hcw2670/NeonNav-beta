@@ -13,7 +13,7 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.9.1**
+**Latest version: 3.9.2**
 
 ## Download
 
@@ -92,12 +92,12 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.9.1
+## What's new in 3.9.2
 
-- **Easier-to-find Settings**: The Settings button (top of the buttons on the right) is now a bright white gear, so it doesn't get mistaken for a brightness control.
-- **Crash fix**: Pressing and holding the map right where you are no longer closes NeonNav. It now tells you you're already there.
+- **Glowing skyline**: Taller buildings light up brighter at the top, so the city skyline stands out as you drive.
+- **Neon highways**: Highways and main roads have a soft glow in each theme's colors. Battery saver and cool-down turn it off.
 
-**Earlier:** 3.9: Natural voices, Downloads once, works offline · 3.8.1: Quicker update alerts
+**Earlier:** 3.9.1: Easier-to-find Settings, Crash fix · 3.9: Natural voices, Downloads once, works offline
 
 ## Found a bug?
 
