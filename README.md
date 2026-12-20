@@ -13,11 +13,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.11.6**
+**Latest version: 3.11.7**
 
 ## Download
 
-**[Download NeonNav-3.11.6.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.6.apk)**
+**[Download NeonNav-3.11.7.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.7.apk)**
 
 This link always gets the newest version.
 
@@ -38,7 +38,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.11.6.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.6.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.11.7.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.7.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -58,7 +58,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.11.6.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.11.7.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -73,7 +73,7 @@ Connect to Android Auto and open NeonNav from the app list. If you don't see it,
 
 Already set up? Updating takes about 2 minutes, and your settings and saved places stay. NeonNav tells you when a new version is out, or you can tap **Check for updates** in its Settings.
 
-1. **Download the new version.** Tap **[Download NeonNav-3.11.6.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.6.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
+1. **Download the new version.** Tap **[Download NeonNav-3.11.7.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.11.7.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
 2. **Restarted your phone since your last install? Restart Shizuku.** If not, skip this step. Shizuku keeps running until the phone restarts (or sometimes when you switch Wi-Fi networks). To restart it, go to **Settings → Developer options → Wireless debugging**, turn it on, then open Shizuku and tap **Start**. You don't need a new pairing code.
 3. **Install the update with UnknownAuto.** Open UnknownAuto, tap **Load APK…** and pick the file with the **newest version number** in its name. An older file, such as `NeonNav-beta.apk`, installs the old version again, and NeonNav will keep asking you to update. Check that UnknownAuto shows the new version number, then tap **Install** and confirm.
 4. **Look for the green ✔.**
@@ -92,12 +92,11 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.11.6
+## What's new in 3.11.7
 
-- **Nearest match first in search**: Searching for a business with several locations now lists the closest one first. Before, a branch farther away could come out on top.
-- **Fewer empty searches**: If the search server doesn't answer, NeonNav now tries once more before showing nothing.
+- **Route choices centered on the map**: After you pick a destination, the map now shows the routes north up and flat, centered in the space above the route card, and adjusts when the card grows.
 
-**Earlier:** 3.11.5: Temperature in °C or °F, Clearer live traffic message, Units choices no longer cut off · 3.11.4: Zooming far out stays put
+**Earlier:** 3.11.6: Nearest match first in search, Fewer empty searches · 3.11.5: Temperature in °C or °F, Clearer live traffic message, Units choices no longer cut off
 
 ## Found a bug?
 
