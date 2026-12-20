@@ -14,11 +14,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.15**
+**Latest version: 3.15.1**
 
 ## Download
 
-**[Download NeonNav-3.15.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.15.apk)**
+**[Download NeonNav-3.15.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.15.1.apk)**
 
 This link always gets the newest version.
 
@@ -39,7 +39,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.15.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.15.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.15.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.15.1.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -59,7 +59,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.15.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.15.1.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -87,7 +87,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.15.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.15.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.15.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.15.1.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -100,7 +100,12 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.15
+## What's new in 3.15.1
+
+- **Live weather shows light rain**: Light rain and snow now show up even when one weather service only says it's cloudy.
+- **Preview the weather**: See rain, snow and a storm on your map anytime: Settings → Map → Preview the weather.
+
+**Also new in 3.15:**
 
 - **Live weather**: Rain on the glass, snow, lightning and fog on the horizon, following the real weather where you are. The space around your arrow stays clear. Switch it off in Settings → Map.
 - **Glowing streets**: A warm streetlight glow along the roads on the night, sunset and synthwave maps.
@@ -110,9 +115,8 @@ Already set up? Your settings and saved places stay.
 - **Eight new languages**: NeonNav now speaks Italian, French, Brazilian Portuguese, Greek, Polish, Dutch, Turkish and Japanese: the screens, the spoken directions and the map labels. It follows your phone's language, or pick one in Settings → Language & units.
 - **Voice on time**: With a natural voice, your music now dips right when the direction starts, not seconds before.
 - **Cooler on long drives**: The map draws at an easier pace while cruising or when no turn is near, and the lighter map comes on after 30 minutes on the vehicle screen, so your phone stays cooler.
-- **Cruise on and off in one tap**: The Cruise button is now an on/off switch. It stays on the map while you cruise (lit pink), and NeonNav remembers your choice, so you never need Settings to turn cruise off. The vehicle screen has Cruise and End cruise too.
 
-**Earlier:** 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise · 3.13: Cruise mode, Cruise mode by default, Now in Spanish, Camera warnings with no destination, Spoken labels on every button
+**Earlier:** 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
 
 ## Found a bug?
 
