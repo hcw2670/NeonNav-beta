@@ -15,7 +15,7 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - US National Weather Service: radar and weather alerts in the US
 - Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras
 - Missouri Department of Transportation: road conditions in Missouri
-- TomTom: live traffic, only if you add your own TomTom key
+- TomTom: live traffic and, if you leave it switched on, place searches (what you type in the search box, and where you are so nearby places come first). Only if you add your own TomTom key
 
 These services also see your phone's IP address, as any website does. NeonNav never sells your location.
 
