@@ -13,7 +13,7 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - Open-Meteo: weather along your route
 - Rainbow Weather: the weather radar outside the US
 - US National Weather Service: radar and weather alerts in the US
-- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras. On a trip these are looked up along your route. In cruise mode they are looked up by map square (about 9 km across) around you, never by your exact position
+- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras
 - Missouri Department of Transportation: road conditions in Missouri
 - TomTom: live traffic and, if you leave it switched on, place searches (what you type in the search box, and where you are so nearby places come first). Only if you add your own TomTom key
 
