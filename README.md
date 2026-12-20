@@ -64,7 +64,16 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 4. You want the green **✔** banner.
 
 ### 5. Open NeonNav
-Allow location and notifications. A **setup check** pops up. Everything should be ✔, and anything with a ✘ has a button to fix it. Live traffic is optional and needs a free [TomTom key](https://developer.tomtom.com), pasted in Settings under Traffic.
+Allow location and notifications. A **setup check** pops up. Everything should be ✔, and anything with a ✘ has a button to fix it. Live traffic is optional and needs a free TomTom key. To get one:
+
+1. Go to **[my.tomtom.com](https://my.tomtom.com/)** and make a free account (no card needed).
+2. Open the menu, tap **Keys**, then **API & SDK Keys**. TomTom has already made a key for you called **My First API key**.
+3. On that key, find the part labelled **Key**. It shows a hidden value. **Tap it to copy the real key.** On a phone you may need to scroll sideways to see it.
+4. In NeonNav, tap the gear, paste the key under **Live traffic** and tap **Save**. NeonNav checks it and says "Traffic is on."
+
+> **Don't copy the line that starts with "ID".** It sits right under the key's name and looks like a key, but it isn't one, and TomTom will turn it down.
+
+With a key saved, search also finds far more businesses, because it looks through TomTom's listings too.
 
 ### 6. Drive
 Connect to Android Auto and open NeonNav from the app list. If you don't see it, go to Android Auto's settings → **Customize launcher**. Try pressing and holding the map to start driving somewhere right away, and the radar button.
