@@ -1,6 +1,6 @@
 # NeonNav privacy policy
 
-Effective December 19, 2026. Contact: neonnavsupport@gmail.com
+Effective December 20, 2026. Contact: neonnavsupport@gmail.com
 
 This policy covers NeonNav from Google Play. NeonNav is a navigation app for phones and Android Auto. There's no account, and NeonNav has no servers of its own that store information about you.
 
@@ -15,6 +15,7 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - US National Weather Service: radar and weather alerts in the US
 - Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras. On a trip these are looked up along your route. In cruise mode they are looked up by map square (about 9 km across) around you, never by your exact position
 - Missouri Department of Transportation: road conditions in Missouri
+- MET Norway: cloud cover for the sky in cruise mode, looked up by area (about 10 km across), never by your exact position
 - TomTom: live traffic and, if you leave it switched on, place searches (what you type in the search box, and where you are so nearby places come first). Only if you add your own TomTom key
 
 These services also see your phone's IP address, as any website does. NeonNav never sells your location.
