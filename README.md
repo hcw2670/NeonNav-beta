@@ -13,11 +13,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.12.1**
+**Latest version: 3.13**
 
 ## Download
 
-**[Download NeonNav-3.12.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.12.1.apk)**
+**[Download NeonNav-3.13.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.13.apk)**
 
 This link always gets the newest version.
 
@@ -38,7 +38,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.12.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.12.1.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.13.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.13.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -58,7 +58,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.12.1.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.13.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -82,7 +82,7 @@ Connect to Android Auto and open NeonNav from the app list. If you don't see it,
 
 Already set up? Updating takes about 2 minutes, and your settings and saved places stay. NeonNav tells you when a new version is out, or you can tap **Check for updates** in its Settings.
 
-1. **Download the new version.** Tap **[Download NeonNav-3.12.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.12.1.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
+1. **Download the new version.** Tap **[Download NeonNav-3.13.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.13.apk)**. The file name has the version number in it, so you can tell it apart from older downloads.
 2. **Restarted your phone since your last install? Restart Shizuku.** If not, skip this step. Shizuku keeps running until the phone restarts (or sometimes when you switch Wi-Fi networks). To restart it, go to **Settings → Developer options → Wireless debugging**, turn it on, then open Shizuku and tap **Start**. You don't need a new pairing code.
 3. **Install the update with UnknownAuto.** Open UnknownAuto, tap **Load APK…** and pick the file with the **newest version number** in its name. An older file, such as `NeonNav-beta.apk`, installs the old version again, and NeonNav will keep asking you to update. Check that UnknownAuto shows the new version number, then tap **Install** and confirm.
 4. **Look for the green ✔.**
@@ -101,13 +101,15 @@ Already set up? Updating takes about 2 minutes, and your settings and saved plac
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.12.1
+## What's new in 3.13
 
-- **Search on the vehicle screen no longer crashes**: Searching on your vehicle's screen and picking a place closed the app as soon as the route choices appeared. Fixed: the choices now show with their time and distance, and you can start from there.
-- **No more crash when a route can't be found**: If no route came back on the vehicle screen (no signal, or nowhere to drive), the app closed. It now shows the message with a Back button.
-- **Places with no name**: Search results, parking and stops that have no name are now listed by their address, where before they could close the app on the vehicle screen.
+- **Cruise mode**: Just want to drive? Tap the steering wheel next to Home and Work. You get the same locked, forward-facing driving view as on a trip, with your speed, the limit and the road you're on, and no route or turn card. SEARCH brings the search bar back, END returns to the normal map. On the vehicle screen it's under Where to? → Cruise.
+- **Cruise mode by default**: Want it all the time? In Settings, turn on Cruise mode by default (just below Quick Go). The driving view is then what you get whenever you're not on a trip, on your phone and the vehicle screen, and it comes back by itself after a trip or once you drive off.
+- **Now in Spanish**: NeonNav speaks Latin American Spanish. Phones set to Spanish (outside Spain) get it automatically: screens, the vehicle screen and spoken directions, using your phone's Spanish voice. You can also pick the language in Settings → Language.
+- **Camera warnings with no destination**: While cruising, speed cameras and average speed zones mapped on OpenStreetMap are announced the same way as on a trip. With no route to check against, NeonNav goes by the way you're heading, so now and then it may mention a camera on a road right beside yours.
+- **Spoken labels on every button**: Screen readers now have a name for each button on the map.
 
-**Earlier:** 3.12: Average speed zones · 3.11.8: Finds far more businesses, Clearer TomTom key steps
+**Earlier:** 3.12.1: Search on the vehicle screen no longer crashes, No more crash when a route can't be found, Places with no name · 3.12: Average speed zones
 
 ## Found a bug?
 
