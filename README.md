@@ -14,11 +14,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.14.2**
+**Latest version: 3.14.3**
 
 ## Download
 
-**[Download NeonNav-3.14.2.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.14.2.apk)**
+**[Download NeonNav-3.14.3.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.14.3.apk)**
 
 This link always gets the newest version.
 
@@ -39,7 +39,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.14.2.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.14.2.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.14.3.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.14.3.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -59,7 +59,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.14.2.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.14.3.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -87,7 +87,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.14.2.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.14.2.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.14.3.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.14.3.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -100,12 +100,11 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.14.2
+## What's new in 3.14.3
 
-- **Easier on your battery**: While Android Auto shows the map, your phone's screen can turn off and its own copy of the map draws at a gentler pace. When the phone starts to warm up, NeonNav eases off sooner, so it doesn't get hot. The warm-phone notice also stays up longer on the vehicle screen.
-- **Better on foot**: The arrow now turns with you at walking pace. If you move the map and then walk or drive on, it comes back to you by itself once your arrow leaves the screen. The Re-center button is now a big labeled button at the bottom of the map.
+- **Other routes while you drive**: With a traffic key, NeonNav now shows other ways to go on the map while you drive, each with how much longer or shorter it is. Tap one to take it. You can turn this off in Settings.
 
-**Earlier:** 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise · 3.13: Cruise mode, Cruise mode by default, Now in Spanish, Camera warnings with no destination, Spoken labels on every button
+**Earlier:** 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise · 3.13: Cruise mode, Cruise mode by default, Now in Spanish, Camera warnings with no destination, Spoken labels on every button
 
 ## Found a bug?
 
