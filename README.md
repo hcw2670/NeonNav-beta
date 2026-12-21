@@ -97,6 +97,7 @@ Already set up? Your settings and saved places stay.
 - **The voice still sounds robotic:** the natural voices download once (about 145 MB). Until then NeonNav uses your phone's voice. Check the download in Settings → **Voice**. If you chose Wi-Fi only, connect to Wi-Fi and give it a few minutes.
 - **UnknownAuto says Shizuku isn't running (after a restart or Wi-Fi change):** turn Wireless debugging back on and tap **Start** in Shizuku. You don't need a new code.
 - **Pairing is stuck on "Searching":** keep the pairing code screen open while you type the code, and make sure Wi-Fi is on. On some phones, set Shizuku's battery use to **No restrictions**.
+- **Xiaomi, Redmi or POCO: Shizuku says "adb permission is limited":** in Settings → **Additional settings** → **Developer options**, also turn on **USB debugging (Security settings)** (Xiaomi asks you to sign in to a Xiaomi account for it). Then turn Wireless debugging off and on, tap **Start** in Shizuku again, and install through UnknownAuto.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
