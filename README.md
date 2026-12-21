@@ -10,7 +10,7 @@
 - **Your car's screens:** the main Android Auto screen, and the one behind the steering wheel in cars that support it
 - **Quick Go:** press and hold the map to start driving there
 - **Demo drive:** watch the map drive a route by itself while parked
-- **Your language:** English, Spanish (Latin America), German and Hungarian, picked from your phone's language
+- **Your language:** 12 languages, including English, Spanish (Latin America), German, Italian, French, Portuguese (Brazil) and Greek, picked from your phone's language
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
@@ -22,7 +22,7 @@
 
 This link always gets the newest version.
 
-> **New here?** Don't install it by tapping the file, or Android Auto will hide it. Follow the [install steps](#install-one-time-about-10-minutes) below. It's a one-time setup.
+> **New here? Start with the [easy install guide](INSTALL.md).** Step by step, with what you should see after each step and fixes for common errors. Don't install NeonNav by tapping the file, or Android Auto will hide it. It's a one-time setup.
 
 **What you need:** an Android phone with Android 11 or newer, a car or head unit with Android Auto (wired or wireless), and Wi-Fi for the one-time setup. Do the setup while parked.
 
@@ -33,10 +33,11 @@ This link always gets the newest version.
 - **Shizuku is what lets UnknownAuto do that.** Regular apps aren't allowed to set that mark. Shizuku gives UnknownAuto the same install permission a computer would have through a USB cable, using Wireless debugging on your phone instead. No computer and no rooting needed.
 - **You set it up once.** After a phone restart, Shizuku just needs a tap on Start again.
 - **NeonNav doesn't need either app to run.** They're only used to install it. Keep them around for installing updates.
+- **Developer options only need to be on while you install.** Once NeonNav is installed you can turn them off (handy if a banking app complains) and NeonNav still shows in Android Auto. Turn them back on for a minute when you install an update.
 
 ## Install (one time, about 10 minutes)
 
-Do these steps once, in order. Check [what you need](#download) first.
+Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
 On your phone, tap **[Download NeonNav-3.16.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.16.apk)**. Don't tap the file to install it yet.
