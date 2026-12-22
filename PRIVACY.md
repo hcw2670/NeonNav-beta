@@ -13,7 +13,7 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - Open-Meteo: weather along your route and, with Live weather on, the current weather where you are, looked up by area (about 10 km across) about every 15 minutes, never by your exact position
 - Rainbow Weather: the weather radar outside the US
 - US National Weather Service: radar and weather alerts in the US
-- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras. On a trip these are looked up along your route. In cruise mode they are looked up by map square (about 9 km across) around you, never by your exact position. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
+- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings and speed bumps along your route, looked up by map square (about 9 km across), never by your exact position. Speed cameras are built into the app and aren't looked up. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
 - Mapillary: a street photo of a business you tap, looked up by the business's spot, never yours
 - Missouri Department of Transportation: road conditions in Missouri
 - MET Norway: with Live weather or the radar zoom-out on, the hourly forecast (to see rain, snow or storms near you), looked up by area (about 10 km across), never by your exact position
