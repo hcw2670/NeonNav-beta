@@ -11,18 +11,20 @@
 - **Quick Go:** press and hold the map to start driving there
 - **Tap a business** for its hours, phone, website and a street photo
 - **Mark the road:** crashes, police, construction, potholes and more in one tap, and NeonNav warns you next time (kept on your phone)
-- **Speed cameras:** built into the app and shown on the map, with a warning in time (only where the law allows it)
+- **Speed and red-light cameras:** built into the app and shown on the map, with a warning in time (only where the law allows it). Have your own camera file? Add it
 - **Your own layout:** move the buttons, make them bigger or smaller, or hide the ones you don't use
+- **Your own look:** pink, purple, blue or green, on a Neon, Sunset, Synthwave or battery-saving Black map
+- **Settings on your car's screen:** everything the phone has, right next to the map, so your phone can stay in your pocket
 - **Demo drive:** watch the map drive a route by itself while parked
 - **Your language:** 12 languages, including English, Spanish (Latin America), German, Italian, French, Portuguese (Brazil) and Greek, picked from your phone's language
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.18**
+**Latest version: 3.19**
 
 ## Download
 
-**[Download NeonNav-3.18.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.18.apk)**
+**[Download NeonNav-3.19.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.19.apk)**
 
 This link always gets the newest version.
 
@@ -44,7 +46,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.18.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.18.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.19.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.19.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -64,7 +66,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.18.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.19.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -92,7 +94,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.18.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.18.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.19.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.19.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -106,15 +108,18 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.18
+## What's new in 3.19
 
-- **Your own screen layout**: Put the buttons where you want them: drag them, make them bigger or smaller, or hide the ones you don't use. Settings > Screen layout. On the vehicle's screen too: while parked, tap Where to? and then Screen layout.
-- **Speed cameras**: Every mapped speed camera is now built into the app, so warnings work from the first mile, on long trips and without signal. Before, long trips missed most of them. You see the cameras on the map too, on trips, in Cruise and without a route. Only where the law allows camera warnings.
-- **Speed sign**: Its size and its left or right position now change on the phone too, not just on the vehicle screen. On an open foldable it lines up with the trip bar.
-- **Vehicle screen**: The whole route now fits on the screen when you pick a place. If the connection drops for a moment, the map comes back by itself.
-- **Small things**: The orange button to mark a spot stays in Cruise when you stop. Voices say if they're male or female. In the UK, Ireland, Australia and New Zealand it's fuel and petrol station now, not gas.
+- **Settings in your vehicle**: Everything in the phone's Settings is now on the vehicle's screen too, right next to the map: theme, voice, speed signs, cameras, your places and more. Tap the gear, and your phone can stay in your pocket. On its map, Cruise gets a button when there's room beside Home and Work (it's always under Where to?), and you can move buttons farther to the left.
+- **Cameras**: Red-light cameras are built in now. You can also add your own camera file (CSV, GPX or speedcam.txt): Settings > Speed & cameras. It stays on your phone. Only where the law allows camera warnings.
+- **Routes your way**: Pick the fastest, the shortest or the simplest route, the one with the fewest turns. You can avoid ferries too. Settings > Driving.
+- **Turns**: An arrow on the road shows your next turn. In Settings > Driving, the map can zoom in closer at turns, or not at all. And the compass above + and − keeps the map north up.
+- **New looks**: The daytime map has shadows and more color. Pick pink, purple, blue or green for the route and the buttons: Settings > Map > App color. Black is a new dark map that saves battery.
+- **UK weather warnings**: Met Office warnings on your route, with where and when you would run into them.
+- **Crashes and closures near you**: With a traffic key you see them on the map without a route too, and you get a heads-up when one is ahead.
+- **Small things**: Green is a new vehicle color. Clear town roads no longer show amber traffic. Long trips no longer freeze the app while it compares routes. Trips of more than half a day say which day you arrive.
 
-**Earlier:** 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
+**Earlier:** 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
 
 ## Found a bug?
 
@@ -127,11 +132,11 @@ The report has your NeonNav version, phone model and any crash details. It doesn
 
 ## Privacy
 
-There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. With Live weather on (Settings → Map), the rain and snow on the map come from Open-Meteo and MET Norway, looked up only by area (about 10 km across), never by your exact position, about every 15 minutes. When you tap a business, its hours, address and phone are looked up on OpenStreetMap and a street photo on Mapillary, by the business's name and spot, never yours. Spots you mark on the road stay on your phone. Speed cameras are built into the app, so nobody is asked where you're driving to find them. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you. If you tap Download update, the new version is downloaded from this page.
+There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. With Live weather on (Settings → Map), the rain and snow on the map come from Open-Meteo and MET Norway, looked up only by area (about 10 km across), never by your exact position, about every 15 minutes. When you tap a business, its hours, address and phone are looked up on OpenStreetMap and a street photo on Mapillary, by the business's name and spot, never yours. Spots you mark on the road stay on your phone. Speed cameras are built into the app, so nobody is asked where you're driving to find them, and a camera file you add yourself stays on your phone. Weather warnings in the UK come as one list for the whole country, so your route isn't sent for them. With a traffic key, TomTom is also asked for crashes and closures around you, by an area about 25 km across, never by your exact position. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you. If you tap Download update, the new version is downloaded from this page.
 
 ## Speed camera data
 
-The speed cameras in NeonNav come from OpenStreetMap: © OpenStreetMap contributors, [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). The list itself is here for anyone: [speed-cameras.csv](speed-cameras.csv). Missing one? Add it on [openstreetmap.org](https://www.openstreetmap.org) and it comes with a later update.
+The speed and red-light cameras in NeonNav come from OpenStreetMap: © OpenStreetMap contributors, [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). The list itself is here for anyone: [speed-cameras.csv](speed-cameras.csv). Missing one? Add it on [openstreetmap.org](https://www.openstreetmap.org) and it comes with a later update.
 
 ## Uninstalling
 

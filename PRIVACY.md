@@ -13,11 +13,12 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - Open-Meteo: weather along your route and, with Live weather on, the current weather where you are, looked up by area (about 10 km across) about every 15 minutes, never by your exact position
 - Rainbow Weather: the weather radar outside the US
 - US National Weather Service: radar and weather alerts in the US
-- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings and speed bumps along your route, looked up by map square (about 9 km across), never by your exact position. Speed cameras are built into the app and aren't looked up. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
+- MeteoAlarm (EUMETNET): the Met Office's weather warnings in the UK, downloaded as one list for the whole country, so your location and route aren't sent
+- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings and speed bumps along your route, looked up by map square (about 9 km across), never by your exact position. Speed and red-light cameras are built into the app and aren't looked up. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
 - Mapillary: a street photo of a business you tap, looked up by the business's spot, never yours
 - Missouri Department of Transportation: road conditions in Missouri
 - MET Norway: with Live weather or the radar zoom-out on, the hourly forecast (to see rain, snow or storms near you), looked up by area (about 10 km across), never by your exact position
-- TomTom: live traffic and, if you leave it switched on, place searches (what you type in the search box, and where you are so nearby places come first). Only if you add your own TomTom key
+- TomTom: live traffic, crashes and closures near you (looked up for an area about 25 km across) and, if you leave it switched on, place searches (what you type in the search box, and where you are so nearby places come first). Only if you add your own TomTom key
 
 These services also see your phone's IP address, as any website does. NeonNav never sells your location.
 
@@ -35,7 +36,7 @@ If you pick a natural voice, NeonNav downloads the voice files once from Hugging
 
 ## Kept on your phone
 
-Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
+Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, a speed camera file you add, downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
 
 ## Bug reports
 
