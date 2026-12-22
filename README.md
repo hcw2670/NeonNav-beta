@@ -9,16 +9,18 @@
 - **Works outside the US:** km/h or mph, speed signs that match the country, and roundabouts that go the right way in left-side countries like Australia and the UK
 - **Your car's screens:** the main Android Auto screen, and the one behind the steering wheel in cars that support it
 - **Quick Go:** press and hold the map to start driving there
+- **Tap a business** for its hours, phone, website and a street photo
+- **Mark the road:** crashes, police, construction, potholes and more in one tap, and NeonNav warns you next time (kept on your phone)
 - **Demo drive:** watch the map drive a route by itself while parked
 - **Your language:** 12 languages, including English, Spanish (Latin America), German, Italian, French, Portuguese (Brazil) and Greek, picked from your phone's language
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.16**
+**Latest version: 3.17**
 
 ## Download
 
-**[Download NeonNav-3.16.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.16.apk)**
+**[Download NeonNav-3.17.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.17.apk)**
 
 This link always gets the newest version.
 
@@ -40,7 +42,7 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.16.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.16.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.17.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.17.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -60,7 +62,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.16.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.17.apk` (usually in Downloads).
 2. Tap **Install** and confirm.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -88,7 +90,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.16.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.16.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.17.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.17.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -102,15 +104,20 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.16
+## What's new in 3.17
 
-- **Sedan, SUV or pickup**: Swap the arrow for a sedan, SUV or pickup in neon pink, white, black, gray, silver, blue or red. Settings > Map.
-- **EV mode**: For electric vehicles: Settings > Vehicle > EV mode. Charging stations instead of gas stations, and a low battery warning.
-- **Clearer exits**: The map zooms in before exits and forks, and the lane arrows are bigger.
-- **Better store search**: Search a store by name and the one near you comes up first.
-- **Fixes**: GPS starts when you turn on location with NeonNav open, and the destination marker no longer covers the arrow.
+- **Tap a business**: Tap a restaurant, shop or gas station on the map, on the phone or the vehicle screen: hours, address, phone, menu, website and a street photo. Call or go there in one tap.
+- **More to mark on the road**: Tap the orange pin while driving and pick crash, construction, road closed, hazard, stalled vehicle, police, speed trap, heavy traffic or pothole. It shows on your map, and NeonNav warns you next time. Crashes, traffic and the like go away by themselves. Saved on your phone only. When you pass one again, NeonNav asks if it's still there.
+- **Zoom**: New + and - buttons on the map. Pinch and double tap now work every time while you drive, and the map keeps following you at any zoom. Vehicles are smaller, sized to the street: Small, Medium, Large or XL in Settings > Map.
+- **A livelier map**: 3D buildings now have windows, and some light up at night. Your destination is a glowing crystal, and Settings > Map shows a picture of every arrow and vehicle. Don't want the windows? Turn off Building windows there. Parks and fields have realistic grass.
+- **3D vehicles**: The sedan, SUV and pickup are now little 3D models that stand on the road, with a shadow by day and their lights on at night. In all 7 colors. Settings > Map.
+- **Smaller speed sign**: Settings > Speed & cameras > Combined puts the speed limit and your speed in one small badge, on the left or right of your vehicle's screen. The arrow then sits lower, so you see more road.
+- **Phone held sideways**: The cards are smaller and tucked to the left, so the road gets the rest of the screen.
+- **Clearer street names**: The voice says road names in full: "OH 315" is now "Ohio Route 315", and "N Main St" is "North Main Street".
+- **For the passenger**: On the vehicle screen, Send to phone puts the place on the phone with its menu and website. The speaker button reads the details aloud.
+- **Fixes**: Home, Work and Vehicle icons stay inside their buttons. The destination marker stays off your vehicle. The street you're on now shows on the vehicle's screen too. Routes work to places right on the Greenwich meridian. The "You've arrived" notification goes away after your trip. The map no longer flickers while parked.
 
-**Earlier:** 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
+**Earlier:** 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
 
 ## Found a bug?
 
@@ -123,7 +130,7 @@ The report has your NeonNav version, phone model and any crash details. It doesn
 
 ## Privacy
 
-There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. In cruise mode, the clouds in the sky come from MET Norway's free weather service, looked up by area (about 10 km across), never by your exact position. With Live weather on (Settings → Map), the rain, snow and fog on the map come from Open-Meteo and MET Norway, also looked up only by area (about 10 km across), about every 15 minutes. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you. If you tap Download update, the new version is downloaded from this page.
+There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. With Live weather on (Settings → Map), the rain and snow on the map come from Open-Meteo and MET Norway, looked up only by area (about 10 km across), never by your exact position, about every 15 minutes. When you tap a business, its hours, address and phone are looked up on OpenStreetMap and a street photo on Mapillary, by the business's name and spot, never yours. Spots you mark on the road stay on your phone. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you. If you tap Download update, the new version is downloaded from this page.
 
 ## Uninstalling
 

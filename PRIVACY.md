@@ -1,6 +1,6 @@
 # NeonNav privacy policy
 
-Effective December 20, 2026. Contact: neonnavsupport@gmail.com
+Effective December 22, 2026. Contact: neonnavsupport@gmail.com
 
 This policy covers NeonNav from Google Play. NeonNav is a navigation app for phones and Android Auto. There's no account, and NeonNav has no servers of its own that store information about you.
 
@@ -13,7 +13,8 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - Open-Meteo: weather along your route and, with Live weather on, the current weather where you are, looked up by area (about 10 km across) about every 15 minutes, never by your exact position
 - Rainbow Weather: the weather radar outside the US
 - US National Weather Service: radar and weather alerts in the US
-- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras. On a trip these are looked up along your route. In cruise mode they are looked up by map square (about 9 km across) around you, never by your exact position
+- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings, speed bumps and speed cameras. On a trip these are looked up along your route. In cruise mode they are looked up by map square (about 9 km across) around you, never by your exact position. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
+- Mapillary: a street photo of a business you tap, looked up by the business's spot, never yours
 - Missouri Department of Transportation: road conditions in Missouri
 - MET Norway: with Live weather or the radar zoom-out on, the hourly forecast (to see rain, snow or storms near you), looked up by area (about 10 km across), never by your exact position
 - TomTom: live traffic and, if you leave it switched on, place searches (what you type in the search box, and where you are so nearby places come first). Only if you add your own TomTom key
@@ -34,7 +35,7 @@ If you pick a natural voice, NeonNav downloads the voice files once from Hugging
 
 ## Kept on your phone
 
-Your settings, saved places, recent destinations, parking spot, downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
+Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
 
 ## Bug reports
 
