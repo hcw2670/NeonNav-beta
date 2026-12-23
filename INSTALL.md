@@ -14,7 +14,7 @@ You'll put **3 apps** on your phone. Only one of them is NeonNav:
 | **UnknownAuto** | Installs NeonNav so Android Auto shows it | Only to install updates |
 | **Shizuku** | Gives UnknownAuto permission to do that | Only to install updates |
 
-**Why?** Android Auto only shows apps that came from the Play Store. NeonNav is a beta that isn't there yet, so UnknownAuto installs it and marks it as a Play Store app. Shizuku is the helper that lets UnknownAuto do that, without a computer or rooting.
+**Why?** Android Auto only shows apps that came from the Play Store. NeonNav is a beta that isn't there, so UnknownAuto installs it and marks it as a Play Store app. Shizuku is the helper that lets UnknownAuto do that, without a computer or rooting.
 
 **Worried about Developer options?** You only need them on **while you install**. When you're done, turn them off (step 6) and NeonNav keeps working in your car. Banking apps that complain about Developer options will be happy again.
 
@@ -120,4 +120,4 @@ Your settings and saved places stay.
 | **Download opens a page instead of a file** | Press and hold the link, choose **Download link**, or open it in Chrome. |
 | **A banking app won't open** | Turn Developer options off (step 6). NeonNav keeps working. |
 
-**Still stuck?** In NeonNav, go to **Settings → Report a bug**, or email **neonnavsupport@gmail.com** with a screenshot of the error. We'll walk you through it.
+**Still stuck?** In NeonNav, go to **Settings → Help & feedback → Report a bug**, or email **neonnavsupport@gmail.com** with a screenshot of the error. We'll walk you through it.

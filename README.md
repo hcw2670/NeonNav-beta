@@ -3,9 +3,12 @@
 **Neon, game-style navigation for Android Auto.** Real turn-by-turn directions on a glowing night map, made to feel like driving through a video game. Free, no account, no ads.
 
 - **Neon map** with 3D buildings, NeonNav's own business icons and a game-style font
-- **Natural voices:** 10 voices (in English) that sound like a real person, made right on your phone so they work with no signal, plus speed limits and lane hints
+- **Natural voices:** 10 voices with names, American and British (in English), that sound like a real person, made right on your phone so they work with no signal, plus speed limits and lane hints
+- **Just ask:** tap the microphone and say "coffee along my route" or "take me home", on your phone and on your car's screen, in all 12 languages
+- **Your own recordings:** let your own voice give the directions ([how to make a voice pack](#make-your-own-voice-pack))
 - **Live traffic** in orange and red right on your route (with a free TomTom key)
 - **Live weather radar** from the National Weather Service in the US and RainViewer everywhere else, and it can stay on while you drive
+- **Fuel prices** in France, Italy and Spain, with the cheapest station one tap away
 - **Warnings on your route:** severe weather in the US and the UK, and floods in England
 - **Works outside the US:** km/h or mph, speed signs that match the country, and roundabouts that go the right way in left-side countries like Australia and the UK
 - **Your car's screens:** the main Android Auto screen, and the one behind the steering wheel in cars that support it
@@ -15,19 +18,19 @@
 - **Speed and red-light cameras:** built into the app and shown on the map, with a warning in time (only where the law allows it). Have your own camera file? Add it
 - **Your own layout:** move the buttons, make them bigger or smaller, or hide the ones you don't use
 - **Your own look:** pink, purple, blue or green, on a Neon, Sunset, Synthwave or battery-saving Black map
-- **Settings on your car's screen:** everything the phone has, right next to the map, so your phone can stay in your pocket
+- **Settings on your car's screen:** nearly everything the phone has, right next to the map, so your phone can stay in your pocket
 - **Demo drive:** watch the map drive a route by itself while parked
-- **Your language:** 12 languages, including English, Spanish (Latin America), German, Italian, French, Portuguese (Brazil) and Greek, picked from your phone's language
+- **Your language:** 12 languages, including English, Spanish (Latin America), German, Italian, French, Portuguese (Brazil) and Greek, picked from your phone's language (a phone in Spain's Spanish or Portugal's Portuguese starts in English; change it in Settings → Language & units)
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.20.1**
+**Latest version: 3.21**
 
 ## Download
 
-**[Download NeonNav-3.20.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.20.1.apk)**
+**[Download NeonNav-3.21.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.21.apk)**
 
-This link always gets the newest version.
+This page always has the newest version.
 
 > **New here? Start with the [easy install guide](INSTALL.md).** Step by step, with what you should see after each step and fixes for common errors. Don't install NeonNav by tapping the file, or Android Auto will hide it. It's a one-time setup.
 
@@ -47,13 +50,13 @@ This link always gets the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.20.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.20.1.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.21.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.21.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
 
 1. Open **[UnknownAuto's download page](https://github.com/GitMag/UnknownAuto/releases/latest)**.
-2. Under **Assets**, tap the file ending in **.apk** (for example `UnknownAuto-1.3.apk`). Skip the "Source code" files.
+2. Under **Assets**, tap the file ending in **.apk** (for example `UnknownAuto-1.7.apk`). Skip the "Source code" files.
 3. Open the downloaded file and install it. If your phone asks, allow installs from your browser. If Play Protect warns you, tap **More details → Install anyway**.
 4. Open UnknownAuto and allow it to install unknown apps when it asks.
 
@@ -67,8 +70,8 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK…** and pick `NeonNav-3.20.1.apk` (usually in Downloads).
-2. Tap **Install** and confirm.
+1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.21.apk` (usually in Downloads).
+2. Tap **Install NeonNav for Android Auto** and confirm. Careful: **Install UnknownAuto for Android Auto** installs UnknownAuto itself, not NeonNav.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
 
@@ -78,31 +81,35 @@ Allow location and notifications. A **setup check** pops up. Everything should b
 1. Go to **[my.tomtom.com](https://my.tomtom.com/)** and make a free account (no card needed).
 2. Open the menu, tap **Keys**, then **API & SDK Keys**. TomTom has already made a key for you called **My First API key**.
 3. On that key, find the part labelled **Key**. It shows a hidden value. **Tap it to copy the real key.** On a phone you may need to scroll sideways to see it.
-4. In NeonNav, tap the gear, paste the key under **Live traffic** and tap **Save**. NeonNav checks it and says "Traffic is on."
+4. In NeonNav, tap the gear, then **Traffic**, then **Paste**. NeonNav checks the key and says "Key works · live traffic is on".
 
 > **Don't copy the line that starts with "ID".** It sits right under the key's name and looks like a key, but it isn't one, and TomTom will turn it down.
 
 With a key saved, search also finds far more businesses, because it looks through TomTom's listings too.
 
+If your NeonNav is in English, it then asks you to pick a voice: tap ▶ to hear one. It downloads once (about 65 MB, on Wi-Fi).
+
+Tap the microphone in the search box once while you're parked, so your phone can ask whether NeonNav may use it. After that you can ask on your car's screen too.
+
 ### 6. Drive
-Connect to Android Auto and open NeonNav from the app list. If you don't see it, go to Android Auto's settings → **Customize launcher**. Try pressing and holding the map to start driving somewhere right away, and the radar button.
+Connect to Android Auto and open NeonNav from the app list. If you don't see it, go to Android Auto's settings → **Customize launcher**. Try the microphone ("coffee along my route"), the quick panel (the last button at the top: Radar, Cruise, Voice, Home, Work and Settings), or tap an open spot on the map and choose **Go here**. On your phone, press and hold the map instead.
 
 ## Updating
 
 Already set up? Your settings and saved places stay.
 
-1. **When NeonNav says a new version is out, tap Download update.** NeonNav downloads it and opens UnknownAuto with it loaded. No alert? Tap **Check for updates** in NeonNav's Settings.
+1. **When NeonNav says a new version is out, tap Download update.** When it's downloaded, tap **Open UnknownAuto**: it opens with the update loaded. No alert? Tap **Check for updates** in NeonNav's Settings.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
-3. **In UnknownAuto, tap Install** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
+3. **In UnknownAuto, tap Install NeonNav for Android Auto** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.20.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.20.1.apk)**, then in UnknownAuto tap **Load APK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.21.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.21.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
 ## Troubleshooting
 
-- **NeonNav doesn't show up in Android Auto:** open NeonNav and go to Settings → **Setup check**. If Android Auto shows ✘, reinstall the same file through UnknownAuto.
-- **The voice still sounds robotic:** the natural voices download once (about 145 MB). Until then NeonNav uses your phone's voice. Check the download in Settings → **Voice**. If you chose Wi-Fi only, connect to Wi-Fi and give it a few minutes.
+- **NeonNav doesn't show up in Android Auto:** open NeonNav and go to Settings → Help & feedback → **Setup check**. If Android Auto shows ✘, reinstall the same file through UnknownAuto.
+- **The voice still sounds robotic:** the natural voices download once (about 65 MB). Until then NeonNav uses your phone's voice. Check the download in Settings → Voice & sounds → **Voice**. Unless you changed it, it waits for Wi-Fi: connect and give it a few minutes. The natural voices only speak English; in other languages you always hear your phone's voice.
 - **UnknownAuto says Shizuku isn't running (after a restart or Wi-Fi change):** turn Wireless debugging back on and tap **Start** in Shizuku. You don't need a new code.
 - **Pairing is stuck on "Searching":** keep the pairing code screen open while you type the code, and make sure Wi-Fi is on. On some phones, set Shizuku's battery use to **No restrictions**.
 - **Shizuku closes by itself when you start it (seen on the Android 18 beta):** uninstall it and get Shizuku from the Play Store instead. UnknownAuto works with either one.
@@ -110,36 +117,55 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.20.1
+## What's new in 3.21
 
-- **Pinch to zoom**: On the vehicle's screen a pinch now zooms right where you are. Before, the map could let go of you and run off.
-- **Re-center**: Moved the map? A big button with its name on it, Re-center, now waits at the bottom of the vehicle's screen, instead of the small arrow at the side.
+- **New voices**: Ten new voices with names, American and British. They sound like real people, stay clear in a loud vehicle and take the place of the old ten. Pick yours in Settings > Voice & sounds.
+- **Just ask**: Tap the microphone and say it: "coffee along my route", "take me home", "how long until we're there?" It works on the phone, on the vehicle's screen and in all 12 languages.
+- **Your own recordings**: Bring your own voice: a ZIP file with a sound for each phrase. Your recording gives the directions, NeonNav's voice adds the street. In Settings > Voice & sounds > Voice.
+- **Fuel prices**: In France, Italy and Spain, search for fuel and every station shows what yours costs. The cheapest is one tap away.
+- **Your word for it**: Roundabout, traffic circle or rotary, with its own name where it has one. And petrol, traffic lights and junctions where people call them that.
+- **The vehicle's screen**: The buttons at the top now stay in the same places, on a trip or not. The last one opens the new quick panel: Radar, Cruise, Voice, Home, Work and Settings on big keys. Tap an open spot on the map and choose Go here. Moved the map? It comes back to you by itself. The 3D buildings stay on during long drives.
+- **Small things**: Your trip stays active when Android Auto drops out for a moment or you stop for fuel. Parked away from the road, NeonNav stays quiet instead of finding a new way over and over. Speed bumps are announced in words. With a traffic key, the route line now sits right on the roads, and roundabouts show your real exit. If a new jam forms on your route, NeonNav looks for a faster way around it. Where people drive on the left, traffic lines now sit on the correct side of the road. Rain no longer colors the whole map on dark themes, and on the vehicle's screen the map moves just as smoothly when it rains. Screenshots can go to your phone's gallery. And Settings shows what looks wrong in your own camera file.
+- **Nicer and lighter**: Real waves on rivers and the sea, and new icons in Settings. In Cruise, the map, street names and speed limits for the road ahead now come in one go. That saves battery and data, and a new limit shows right away.
 
-**And in 3.20:**
-
-- **Battery**: The map on your vehicle's screen is less than half the work for your phone now, so it uses less battery and stays cooler. It also needs the mobile network less, and it rests when you stand still, on the phone too.
-- **Roundabouts**: The roundabout icon now shows your real exit: the arrow leaves where your exit is, with its number in the middle. On your phone and in your vehicle.
-- **Camera warnings**: Missed the beep? NeonNav can repeat it every 3, 5 or 10 seconds until you've passed the camera: Settings > Speed & cameras. And an average speed marker that's in your own camera file twice now warns only once.
-- **Zoom**: Trips start closer in. The map moves out smoothly as you speed up and shows more of a long, clear road. And only real storms pull it back now, not every bit of rain.
-- **Nicer rain**: Rain on the map looks like water now. Drops run down the glass and join up, and when you drive, the rain comes toward you. It also takes less work to draw.
-- **Flood warnings in England**: Flood alerts and warnings on your route, from the Environment Agency. Tap one on the route card to read it in full.
-- **Screenshot button**: One tap saves the map with the place, time, direction and speed, for example when a camera is missing. The button is off until you show it: Settings > Screen layout > Move the buttons. The pictures stay on your phone until you share them.
-- **Small things**: New in Settings > Driving: Avoid unpaved roads. Road numbers are always spoken the same way (Route one twelve). A third speed sign style, Stacked, puts the limit above your speed. On the vehicle's screen, buttons you put at the side of the map now stay there beside the music too (place yours there once more), and the street tag is smaller.
-
-**Earlier:** 3.19: Settings in your vehicle, Cameras, Routes your way, Turns, New looks, UK weather warnings, Crashes and closures near you, Small things · 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
+**Earlier:** 3.20.1: Pinch to zoom, Re-center · 3.20: Battery, Roundabouts, Camera warnings, Zoom, Nicer rain, Flood warnings in England, Screenshot button, Small things · 3.19: Settings in your vehicle, Cameras, Routes your way, Turns, New looks, UK weather warnings, Crashes and closures near you, Small things · 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
 
 ## Found a bug?
 
-1. In NeonNav, go to **Settings → Report a bug**.
+1. In NeonNav, go to **Settings → Help & feedback → Report a bug**.
 2. Your email app opens with the details already filled in. Say what happened at the top and tap Send.
 
 If NeonNav ever closes by itself, the next time you open it you'll get a **Send report** button that does the same. You can also email **neonnavsupport@gmail.com** directly.
 
-The report has your NeonNav version, phone model and any crash details. It doesn't include your location or saved places.
+The report has your NeonNav and Android version, your phone model, a few technical details (like how NeonNav was installed and whether you've added a traffic key) and any crash details. You see all of it before you send it. It doesn't include your location or saved places.
 
 ## Privacy
 
-There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. With Live weather on (Settings → Map), the rain and snow on the map come from Open-Meteo and MET Norway, looked up only by area (about 10 km across), never by your exact position, about every 15 minutes. When you tap a business, its hours, address and phone are looked up on OpenStreetMap and a street photo on Mapillary, by the business's name and spot, never yours. Spots you mark on the road stay on your phone. Speed cameras are built into the app, so nobody is asked where you're driving to find them, and a camera file you add yourself stays on your phone. Weather warnings in the UK and flood warnings in England come as one list each for the whole country, so your route isn't sent for them. Screenshots you take with NeonNav's own button have the place, time, direction and speed in them, and stay on your phone until you share them. With a traffic key, TomTom is also asked for crashes and closures around you, by an area about 25 km across, never by your exact position. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you. If you tap Download update, the new version is downloaded from this page.
+There's no account, and nothing is sent to the developer unless you send a bug report yourself. Maps, routes, search and weather come from free public services, and from TomTom if you add a traffic key. For directions, speed limits, searches and the weather on your route they get your exact position, where you're going and your route; while you drive without a route, your last few positions and a point up to 20 km ahead on your road are looked up for the speed limits there. The [privacy policy](PRIVACY.md#the-beta-version) names every service and what it gets. If you pick a natural voice, NeonNav downloads it once from Hugging Face (or this page as a backup), and your directions are then spoken entirely on your phone. Recordings you add yourself stay on your phone. If you tap the microphone, NeonNav listens until you've finished your sentence or answered its question, never by itself. Your phone's own speech recognition turns it into words. Depending on your phone and its settings, that happens on the phone or at the company that makes it, such as Google; NeonNav keeps neither the sound nor the words. A place you ask for is looked up like one you type. When you look for fuel in France, the official price list is asked for the map squares you look in (about 11 by 8 km), never for your exact position; Italy's and Spain's lists come as one file for the whole country, so your position isn't sent. With Live weather on (Settings → Map), the rain and snow on the map come from Open-Meteo and MET Norway, looked up only by area (about 10 km across), never by your exact position, about every 15 minutes. When you tap a business, its hours, address and phone are looked up on OpenStreetMap and a street photo on Mapillary, by the business's name and spot, never yours. Spots you mark on the road stay on your phone. Speed cameras are built into the app, so nobody is asked where you're driving to find them, and a camera file you add yourself stays on your phone. Railroad crossings and speed bumps on your route are looked up by map square (about 9 km across). Weather warnings in the UK and flood warnings in England come as one list each for the whole country, so your route isn't sent for them. Screenshots you take with NeonNav's own button have the place, time, direction and speed in them, and stay on your phone until you share them. With a traffic key, TomTom gets your position, your destination and your route too. Only crashes and closures around you are looked up by an area (about 25 km across). If you pick someone for arrival texts, NeonNav sends them from your own number. If Android's own backup is switched on, your phone can keep a copy of your settings and saved places in your own Google account. When you open NeonNav (at most every half hour), it also checks this page to see if there's a newer version. It only reads the version number and sends nothing about you. If you tap Download update, the new version is downloaded from this page.
+
+## Make your own voice pack
+
+A voice pack is a ZIP (or TAR.GZ) file with a short sound for each phrase, as MP3, M4A, OGG or WAV. Record what you like and leave out what you don't: for everything that's missing, NeonNav's own voice steps in, and it adds the street names too. Then add it in **Settings → Voice & sounds → Voice → Add a voice pack**. Only use recordings you made yourself or are allowed to use. They stay on your phone.
+
+| Name of the file | What to say |
+|---|---|
+| `TurnLeft`, `TurnRight`, `KeepLeft`, `KeepRight`, `ExitLeft`, `ExitRight`, `Straight`, `uturn` | Turn left, turn right, ... continue straight, make a U-turn |
+| `200`, `400`, `800`, `1500` | In 0.1 miles, in a quarter mile, in half a mile, in one mile |
+| `200meters`, `400meters`, `800meters`, `1000meters`, `1500meters` | The same in meters |
+| `Roundabout`, then `First` to `Seventh` | At the roundabout, take the first exit, ... take the seventh exit |
+| `AndThen` | And then (between two turns) |
+| `StartDrive`, `Arrive`, `TickerPoints` | Setting off, you've arrived, finding a new route |
+| `Police`, `ApproachSpeedCam`, `ApproachRedLightCam`, `ApproachAccident`, `ApproachTraffic`, `ApproachHazard` | Police ahead, speed camera ahead, ... hazard ahead |
+
+More than one for the same phrase? Number them (`TurnLeft1`, `TurnLeft2`): NeonNav picks one each time.
+
+## Voices
+
+The natural voices are computer-generated: [Phonon](https://huggingface.co/gradium/phonon-31m-en) by Gradium, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+## Fuel prices
+
+France: [DGCCRF, prix-carburants.gouv.fr](https://www.prix-carburants.gouv.fr/), [Licence Ouverte 2.0](https://github.com/etalab/licence-ouverte/blob/master/LO.md). Italy: [MIMIT, Osservaprezzi carburanti](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti), [IODL 2.0](https://www.dati.gov.it/content/italian-open-data-license-v20). Spain: [Origen de los datos: Ministerio para la Transición Ecológica y el Reto Demográfico](https://geoportalgasolineras.es/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). NeonNav tells you when a price is older, leaves out very old ones and ones that look like a typing mistake, and tidies up names and addresses. Pick your fuel in **Settings → Vehicle → Fuel**. The lists for Italy and Spain are about 8 MB each and come once a day at most, only when you look for fuel there.
 
 ## Speed camera data
 
