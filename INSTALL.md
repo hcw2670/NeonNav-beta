@@ -114,6 +114,7 @@ Your settings and saved places stay.
 | **Shizuku: pairing stuck on "Searching"** | Keep the 6-digit code screen open while you type the code, and stay on Wi-Fi. Some phones need Shizuku's battery setting on **No restrictions**. |
 | **Shizuku: "adb permission is limited"** (Xiaomi, Redmi, POCO) | Turn on **USB debugging (Security settings)** in Developer options, turn Wireless debugging off and on, and tap **Start** again. |
 | **Wireless debugging won't turn on** | Connect to Wi-Fi first. Samsung: turn off **Auto Blocker** while you set up. |
+| **Shizuku closes by itself when you start it** (seen on the Android 18 beta) | Uninstall it and get **Shizuku** from the Play Store instead. UnknownAuto works with either one. |
 | **Shizuku says "Start failed" or shows an error** | Turn Wireless debugging off and on, then tap **Start** again. Still stuck? Do the pairing again (step 4, from point 2). |
 | **"App not installed"** | Uninstall the old NeonNav first (this resets its settings), then install through UnknownAuto again. |
 | **Download opens a page instead of a file** | Press and hold the link, choose **Download link**, or open it in Chrome. |

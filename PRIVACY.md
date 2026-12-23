@@ -14,6 +14,7 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - Rainbow Weather: the weather radar outside the US
 - US National Weather Service: radar and weather alerts in the US
 - MeteoAlarm (EUMETNET): the Met Office's weather warnings in the UK, downloaded as one list for the whole country, so your location and route aren't sent
+- Environment Agency: flood warnings in England, also one list for the whole country
 - Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings and speed bumps along your route, looked up by map square (about 9 km across), never by your exact position. Speed and red-light cameras are built into the app and aren't looked up. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
 - Mapillary: a street photo of a business you tap, looked up by the business's spot, never yours
 - Missouri Department of Transportation: road conditions in Missouri
@@ -36,7 +37,7 @@ If you pick a natural voice, NeonNav downloads the voice files once from Hugging
 
 ## Kept on your phone
 
-Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, a speed camera file you add, downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
+Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, a speed camera file you add, screenshots you take with NeonNav's own button (each has the place, time, direction and speed in it, so sharing one shares those too), downloaded voices and offline maps stay on your phone. Uninstalling NeonNav or clearing its data deletes them.
 
 ## Bug reports
 
