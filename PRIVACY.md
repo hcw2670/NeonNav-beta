@@ -1,6 +1,6 @@
 # NeonNav privacy policy
 
-Effective December 23, 2026. Contact: neonnavsupport@gmail.com
+Effective December 24, 2026. Contact: neonnavsupport@gmail.com
 
 This policy covers NeonNav from Google Play. The beta from this GitHub page has no ads and no purchases and uses other services: see [The beta version](#the-beta-version). NeonNav is a navigation app for phones and Android Auto. There's no account, and NeonNav has no servers of its own that store information about you.
 
@@ -43,7 +43,7 @@ NeonNav uses the microphone only after you tap its microphone button, until you'
 
 ## Kept on your phone
 
-Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, the name and number of the person you pick for arrival texts, a speed camera file you add, screenshots you take with NeonNav's own button (each has the place, time, direction and speed in it, so sharing one shares those too), downloaded voices, voice recordings you add and offline maps are kept on your phone. If Android's own backup is switched on, your phone can also keep a copy in your own Google account, except of the screenshots and voice recordings. Uninstalling NeonNav or clearing its data deletes them from your phone. Screenshots you save to your phone's gallery are ordinary pictures there: other apps and your photo backup can see them, and they stay when you uninstall NeonNav.
+Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, drives you record in Settings → Performance (they leave your phone only when you share them yourself), the name and number of the person you pick for arrival texts, a speed camera file you add, screenshots you take with NeonNav's own button (each has the place, time, direction and speed in it, so sharing one shares those too), downloaded voices, voice recordings you add and offline maps are kept on your phone. If Android's own backup is switched on, your phone can also keep a copy in your own Google account, except of the screenshots and voice recordings. Uninstalling NeonNav or clearing its data deletes them from your phone. Screenshots you save to your phone's gallery are ordinary pictures there: other apps and your photo backup can see them, and they stay when you uninstall NeonNav.
 
 If you allow it, NeonNav reads your vehicle's speed and its fuel or battery level through Android Auto. They're only used on your phone.
 
@@ -84,8 +84,8 @@ The beta from this GitHub page has no ads and no purchases. Voices, Speaking to 
 - OpenFreeMap: the map itself, in squares of about 1 to 2.5 km or bigger
 - Amazon Web Services: pictures of the hills, in squares of about 5 km or bigger
 - Open-Meteo and MET Norway: the weather where you are, for an area about 10 km across
-- The US National Weather Service (or Iowa State University when it doesn't answer) in and near the US, RainViewer everywhere else: the weather radar, in squares of about 50 km or bigger
-- overpass-api.de and overpass.kumi.systems (OpenStreetMap data): railroad crossings and speed bumps along your route, for map squares about 9 km across
+- The US National Weather Service (or Iowa State University when it doesn't answer) in and near the US, RainViewer everywhere else: the weather radar, in squares of about 50 km or bigger. With Live weather on, one such square is also looked up now and then while you drive, so the rain on the map is the rain that's really there
+- overpass-api.de and overpass.kumi.systems (OpenStreetMap data): railroad crossings and speed bumps along your route, for map squares about 9 km across, and gas, charging and hospitals farther away when there are none near you, for a spot rounded to about 10 km
 - France's official fuel price list, only when you look for fuel there: map squares of about 11 by 8 km
 - TomTom, only with your own key: crashes and closures near you, for an area about 25 km across, and the colors of slow roads, by map squares
 
