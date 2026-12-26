@@ -1,6 +1,6 @@
 # NeonNav privacy policy
 
-Effective December 24, 2026. Contact: neonnavsupport@gmail.com
+Effective December 26, 2026. Contact: neonnavsupport@gmail.com
 
 This policy covers NeonNav from Google Play. The beta from this GitHub page has no ads and no purchases and uses other services: see [The beta version](#the-beta-version). NeonNav is a navigation app for phones and Android Auto. There's no account, and NeonNav has no servers of its own that store information about you.
 
@@ -16,7 +16,7 @@ NeonNav uses your phone's location to show where you are, give directions and re
 - US National Weather Service: the radar in the US (or Iowa State University when it doesn't answer) and weather alerts at points along your route there
 - MeteoAlarm (EUMETNET): the Met Office's weather warnings in the UK, downloaded as one list for the whole country, so your location and route aren't sent
 - Environment Agency: flood warnings in England, also one list for the whole country
-- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings and speed bumps along your route, looked up by map square (about 9 km across), never by your exact position. Speed and red-light cameras are built into the app and aren't looked up. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
+- Overpass.ch and Private.coffee (OpenStreetMap data): railroad crossings and speed bumps along your route, looked up by map square (about 9 km across), never by your exact position. When you ask for them, also gas, charging, hospitals, pharmacies, rest areas, car washes and train stations farther away when there are none near you, for a spot rounded to about 10 km. Speed and red-light cameras are built into the app and aren't looked up. When you tap a business on the map, its hours, address, phone and website are looked up here too, by the business's name and spot, never yours
 - Mapillary: a street photo of a business you tap, looked up by the business's spot, never yours
 - The official fuel price lists of France, Italy and Spain: only when you look for fuel in one of these countries. The French list gets the map squares you look in (about 11 by 8 km), never your exact position; Italy's and Spain's are downloaded as one list for the whole country, so your location isn't sent
 - Missouri Department of Transportation: road conditions in Missouri, also one list for everybody
@@ -43,7 +43,7 @@ NeonNav uses the microphone only after you tap its microphone button, until you'
 
 ## Kept on your phone
 
-Your settings, saved places, recent destinations, parking spot, the spots you mark on the road, drives you record in Settings → Performance (they leave your phone only when you share them yourself), the name and number of the person you pick for arrival texts, a speed camera file you add, screenshots you take with NeonNav's own button (each has the place, time, direction and speed in it, so sharing one shares those too), downloaded voices, voice recordings you add and offline maps are kept on your phone. If Android's own backup is switched on, your phone can also keep a copy in your own Google account, except of the screenshots and voice recordings. Uninstalling NeonNav or clearing its data deletes them from your phone. Screenshots you save to your phone's gallery are ordinary pictures there: other apps and your photo backup can see them, and they stay when you uninstall NeonNav.
+Your settings, saved places, recent destinations, parking spot, the place where you parked when that's 50 to 400 meters from a saved place you had driven to (so NeonNav can offer to move the saved place there; it's dropped once you've answered, or after about two weeks) and the saved places you said no for, the spots you mark on the road, drives you record in Settings → Performance (they leave your phone only when you share them yourself), the name and number of the person you pick for arrival texts, a speed camera file you add, screenshots you take with NeonNav's own button (each has the place, time, direction and speed in it, so sharing one shares those too), downloaded voices, voice recordings you add and offline maps are kept on your phone. If Android's own backup is switched on, your phone can also keep a copy in your own Google account, except of the screenshots and voice recordings. Uninstalling NeonNav or clearing its data deletes them from your phone. Screenshots you save to your phone's gallery are ordinary pictures there: other apps and your photo backup can see them, and they stay when you uninstall NeonNav.
 
 If you allow it, NeonNav reads your vehicle's speed and its fuel or battery level through Android Auto. They're only used on your phone.
 
@@ -74,7 +74,7 @@ The beta from this GitHub page has no ads and no purchases. Voices, Speaking to 
 **These get your exact location**
 
 - FOSSGIS (valhalla1.openstreetmap.de, routing.openstreetmap.de) and the OSRM project (router.project-osrm.org), free servers with OpenStreetMap data: where you are, where you're going and points along the route, for directions, lanes, traffic lights and speed limits. While you drive without a route, or where its speed limit isn't known, your last few positions and a point 3 to 20 km ahead on your road go there, for the names and speed limits of the road ahead: when you set off, turn off or get to the end of that stretch, and every few seconds while it isn't clear which road you're on
-- Photon by komoot: what you type or say in a search, and where you are so nearby places come first. Also a spot you pick on the map, and your destination when you look for parking
+- Photon by komoot: what you type or say in a search, and where you are so nearby places come first. Also a spot you pick on the map, your destination when you look for parking, and where you are when you set Home or Work on your phone while standing still, for the address of that spot
 - Open-Meteo: points along your route, the start and the destination included, for the weather there
 - US National Weather Service: points along your route in the US, for weather alerts
 - TomTom, only if you add your own TomTom key: where you are, where you're going and your route (without a route also a point 3 to 20 km ahead on your road), for traffic, parking, stops on the way (and what you look for there) and speed limits. Also what you type or say in the main search, unless you switch that off
@@ -85,7 +85,7 @@ The beta from this GitHub page has no ads and no purchases. Voices, Speaking to 
 - Amazon Web Services: pictures of the hills, in squares of about 5 km or bigger
 - Open-Meteo and MET Norway: the weather where you are, for an area about 10 km across
 - The US National Weather Service (or Iowa State University when it doesn't answer) in and near the US, RainViewer everywhere else: the weather radar, in squares of about 50 km or bigger. With Live weather on, one such square is also looked up now and then while you drive, so the rain on the map is the rain that's really there
-- overpass-api.de and overpass.kumi.systems (OpenStreetMap data): railroad crossings and speed bumps along your route, for map squares about 9 km across, and gas, charging and hospitals farther away when there are none near you, for a spot rounded to about 10 km
+- overpass-api.de and overpass.kumi.systems (OpenStreetMap data): railroad crossings and speed bumps along your route, for map squares about 9 km across, and gas, charging, hospitals, pharmacies, rest areas, car washes and train stations farther away when there are none near you, for a spot rounded to about 10 km
 - France's official fuel price list, only when you look for fuel there: map squares of about 11 by 8 km
 - TomTom, only with your own key: crashes and closures near you, for an area about 25 km across, and the colors of slow roads, by map squares
 
