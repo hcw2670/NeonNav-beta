@@ -1,0 +1,24 @@
+NeonNav camera file: the CSV
+============================
+
+First line, exactly like this, then one camera per line:
+
+longitude,latitude,type,speed,dirtype,direction,name
+-1.234567,52.345678,1,30,1,180,A1 Example Road
+-1.234567,52.345678,3,0,0,0,Example Street red light
+
+longitude, latitude   decimal degrees, WGS84 (longitude first, minus sign for west)
+type                  1 = fixed speed camera
+                      2 = speed and red light in one
+                      3 = red light only
+                      4 = average speed camera
+                      5 = mobile camera spot
+                      100010 = START of an average speed section, 100011 = its END
+speed                 the limit in mph (0 = not known). NeonNav asks whether the file is in mph or km/h
+dirtype               0 = all directions, 1 = one direction, 2 = both directions
+direction             0 to 359, the way the TRAFFIC is driving that gets checked (0 = north, 90 = east), 0 with dirtype 0
+name                  anything you like, may stay empty
+
+Average speed sections: one line with 100010 where it starts and one with 100011 where it ends, both with the direction of the traffic.
+NeonNav finds the pairs by itself and shows you the ones it isn't sure about.
+Save it as UTF-8 text with the ending .csv, zipped or not.

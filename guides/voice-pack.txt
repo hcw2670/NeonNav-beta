@@ -1,0 +1,57 @@
+NeonNav voice pack: the file names
+==================================
+
+A pack is one ZIP (or TAR.GZ) with a sound file for each phrase. The name of the file says which phrase it is.
+
+- Sounds: MP3, OGG, OPUS, M4A, AAC, WAV or FLAC, at most 4 MB each and about 60 MB all together.
+- Capital letters, spaces and dashes in a name don't matter: TurnLeft.mp3, turn left.mp3 and Turn-Left.mp3 are the same.
+- Folders are fine: they don't have to be there, and they don't hurt.
+- Several recordings of one phrase: TurnLeft1.mp3, TurnLeft2.mp3 ... up to nine. NeonNav picks one by chance.
+  (Not for the distances: 2001.mp3 would be another name.)
+- You don't need all of them. When a phrase is missing, NeonNav's reading voice says the whole sentence.
+- NeonNav cuts the silence at both ends and makes all of them equally loud.
+- The words below are only a suggestion. Say it your way.
+
+FILE NAME                WHAT TO SAY                       WHEN
+-----------------------------------------------------------------------------------------
+200.mp3                  In 0.1 miles / in 200 yards       distance before a turn, miles
+400.mp3                  In a quarter of a mile            distance, miles
+800.mp3                  In half a mile                    distance, miles
+1500.mp3                 In one mile                       distance, miles
+200meters.mp3            In 200 metres                     distance, only when the app is set to km
+400meters.mp3            In 400 metres                     distance, km
+800meters.mp3            In 800 metres                     distance, km
+1000meters.mp3           In 1 kilometre                    distance, km
+1500meters.mp3           In 1.5 kilometres                 distance, km
+TurnLeft.mp3             Turn left                         
+TurnRight.mp3            Turn right                        
+KeepLeft.mp3             Keep left                         also slight left turns and forks
+KeepRight.mp3            Keep right                        also slight right turns and forks
+ExitLeft.mp3             Take the exit on the left         
+ExitRight.mp3            Take the exit on the right        
+Straight.mp3             Go straight on                    
+uturn.mp3                Make a U-turn                     
+Roundabout.mp3           At the roundabout, take the       comes right before First to Seventh, so record it as the first half of the sentence
+First.mp3                first exit                        
+Second.mp3               second exit                       
+Third.mp3                third exit                        
+Fourth.mp3               fourth exit                       
+Fifth.mp3                fifth exit                        
+Sixth.mp3                sixth exit                        
+Seventh.mp3              seventh exit                      
+AndThen.mp3              and then                          between two turns close together
+Arrive.mp3               You have arrived                  
+StartDrive.mp3           Let's go                          when a trip starts
+TickerPoints.mp3         Finding a new route               when you leave the route
+Police.mp3               Police ahead                      for police spots you marked yourself
+ApproachSpeedCam.mp3     Speed camera ahead                
+ApproachRedLightCam.mp3  Red light camera ahead            
+ApproachAccident.mp3     Accident ahead                    
+ApproachTraffic.mp3      Traffic ahead                     
+ApproachHazard.mp3       Hazard ahead                      
+
+How a sentence is put together: distance + turn, for example 400.mp3 + TurnLeft.mp3. Then the reading voice says the street.
+Two turns close together: 200.mp3 + TurnLeft.mp3 + AndThen.mp3 + TurnRight.mp3. A roundabout: 400.mp3 + Roundabout.mp3 + Second.mp3.
+In miles, a distance is only used when it's close (at most a quarter off); otherwise the reading voice says the whole sentence.
+
+Average speed sections, speed limits, ferries, merging and everything else are always said by the reading voice.
