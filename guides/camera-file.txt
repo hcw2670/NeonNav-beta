@@ -19,6 +19,38 @@ dirtype               0 = all directions, 1 = one direction, 2 = both directions
 direction             0 to 359, the way the TRAFFIC is driving that gets checked (0 = north, 90 = east), 0 with dirtype 0
 name                  anything you like, may stay empty
 
-Average speed sections: one line with 100010 where it starts and one with 100011 where it ends, both with the direction of the traffic.
-NeonNav finds the pairs by itself and shows you the ones it isn't sure about.
+DIRECTION
+---------
+It's always the way the traffic travels past the camera, not the way the camera faces.
+Example: the camera faces 180 (south), the traffic it checks drives towards 0 (north): write 0.
+
+One direction (dirtype 1): the direction of the traffic that gets checked.
+-1.234567,52.345678,1,30,1,0,Example Road
+
+Both directions (dirtype 2): the bearing of the road, either one of its two directions (on an east-west road 90 or 270, both work).
+-1.234567,52.345678,1,30,2,90,High Street
+Please don't write 0 there as a placeholder: 0 means north, and on an east-west road NeonNav would take the camera for one on a crossing road.
+
+You only know which way the camera faces? Then use dirtype 2 with that bearing. Some cameras photograph from the front and some from behind,
+so turning it around by 180 would be a guess. The road is the same either way, and NeonNav warns in both directions.
+You don't know any direction? dirtype 0, direction 0.
+
+AVERAGE SPEED SECTIONS
+----------------------
+One line with 100010 where the section starts and one with 100011 where it ends, both with the direction of the traffic:
+-1.234567,52.345678,100010,50,1,0,Example Road
+-1.234567,52.381614,100011,50,1,0,Example Road
+
+NeonNav finds the pairs by itself and shows you the ones it isn't sure about. A start and an end go together when
+- the limit is the same on both (or not known on one of them),
+- the end lies roughly ahead of the start (within 70 degrees of its direction),
+- both have roughly the same direction,
+- they are 300 m to 30 km apart in a straight line.
+The nearest end that fits is taken, and each one is used once. Both sides of the road are checked? Then write one pair for each direction.
+
+SMALL FILES
+-----------
+NeonNav uses the average speed sections to make sure that the directions in a file really mean the traffic. It needs at least 5 clear ones for that.
+With fewer, cameras with dirtype 1 warn in both directions. That's on purpose. Please use the same meaning of "direction" in the whole file.
+
 Save it as UTF-8 text with the ending .csv, zipped or not.
