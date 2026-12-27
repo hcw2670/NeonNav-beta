@@ -29,11 +29,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.25**
+**Latest version: 3.25.1**
 
 ## Download
 
-**[Download NeonNav-3.25.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.apk)**
+**[Download NeonNav-3.25.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.1.apk)**
 
 This page always has the newest version.
 
@@ -55,7 +55,7 @@ This page always has the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.25.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.25.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.1.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -75,7 +75,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.25.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.25.1.apk` (usually in Downloads).
 2. Tap **Install NeonNav for Android Auto** and confirm. Careful: **Install UnknownAuto for Android Auto** installs UnknownAuto itself, not NeonNav.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -107,7 +107,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install NeonNav for Android Auto** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.25.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.25.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.1.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -122,7 +122,11 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.25
+## What's new in 3.25.1
+
+- **Typing on the vehicle's screen**: When you typed a destination on your vehicle's screen, the list of places could come up after the third letter and stop you from typing on. Now NeonNav waits until you're done. The places come after a short pause, or right away with the magnifying glass.
+
+**New in 3.25, from the same day:**
 
 - **The vehicle on the map signals before a turn**: Choose the pickup, the SUV or the sedan under Settings > Map > Arrow, and a small light on its back blinks before a turn or an exit, on the side you're going to. When you leave a roundabout, too. It goes by your route, not by your real turn signal, so see it as a reminder to use that one. On the vehicle's screen it takes a phone with Android 14 or newer. You can switch it off under Settings > Map > Turn signal.
 - **Where am I?**: A screen for the moment you need help and have to say where you are. It shows the road and which way you're heading, the nearest intersection (on a highway, the last exit and the next one), the nearest town, your exact coordinates and, in many countries, the emergency number. In Britain and Ireland, the grid reference as well. NeonNav can read out where you are, with the coordinates slowly, digit by digit. It works without a signal, too, with the map your phone already has. Just ask "Where am I?", or open it in Settings, or in the quick panel on your vehicle's screen. NeonNav never calls anybody by itself.
