@@ -7,7 +7,7 @@
 - **Just ask:** tap the microphone and say "coffee along my route" or "take me home", on your phone and on your car's screen, in all 12 languages
 - **Your own recordings:** let your own voice give the directions ([how to make a voice pack](#make-your-own-voice-pack))
 - **Live traffic** in orange and red right on your route (with a free TomTom key)
-- **Live weather radar** from the National Weather Service in the US and RainViewer everywhere else, and it can stay on while you drive
+- **Live weather radar** from the National Weather Service in the US and RainViewer everywhere else, and it can stay on while you drive. It tells you where no radar looks
 - **Live weather on the map:** rain, snow, a winter mix, freezing rain, hail and storms, each with its own look, as they really fall where you are, on your phone and on your car's screen
 - **A way without tolls:** shown beside the fastest one, with how much longer it takes, and your trip stays off toll roads when you pick it
 - **Your next turn over the music:** when another app fills your car's screen, the next turn comes up there as the voice says it
@@ -16,6 +16,7 @@
 - **Works outside the US:** km/h or mph, speed signs that match the country, and roundabouts that go the right way in left-side countries like Australia and the UK
 - **Your car's screens:** the main Android Auto screen, and the one behind the steering wheel in cars that support it
 - **Quick Go:** press and hold the map to start driving there
+- **Finds the city you mean:** even when a street or a restaurant around you has its name, and it asks before a long detour
 - **Tap a business** for its hours, phone, website and a street photo
 - **Mark the road:** crashes, police, construction, potholes and more in one tap, and NeonNav warns you next time (kept on your phone)
 - **Speed and red-light cameras:** built into the app and shown on the map, with a warning in time (only where the law allows it). Have your own camera file? Add it
@@ -28,11 +29,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.24**
+**Latest version: 3.25**
 
 ## Download
 
-**[Download NeonNav-3.24.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.24.apk)**
+**[Download NeonNav-3.25.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.apk)**
 
 This page always has the newest version.
 
@@ -54,7 +55,7 @@ This page always has the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.24.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.24.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.25.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -74,7 +75,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.24.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.25.apk` (usually in Downloads).
 2. Tap **Install NeonNav for Android Auto** and confirm. Careful: **Install UnknownAuto for Android Auto** installs UnknownAuto itself, not NeonNav.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -106,7 +107,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install NeonNav for Android Auto** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.24.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.24.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.25.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.25.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -121,26 +122,24 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.24
+## What's new in 3.25
 
-- **Moonlight, a calm night map**: A new look for the map: gray roads in the light of the moon, quiet shadows and no neon. Your route is blue. Pick it in Settings > Map > Map theme > Moonlight. It's a night map, so it stays dark by day too, like Midnight and Black. Go back to another theme, and the color your app had comes back with it.
-- **Sunset on the map**: With the Neon theme, the light map no longer turns into the dark one from one second to the next. It darkens softly with the light outside, and brightens again in the morning. On your phone that happens by itself. On the vehicle's screen, pick Settings > Map > Day or night map > By the sun. With Auto, your vehicle still says when it's day or night, but as long as it's light outside, the dark map is easier to read now.
-- **Five sounds for cameras**: Pick what you hear right before a camera warning: Settings > Speed & cameras > Camera sound. There's a beep, two tones, a hint of a siren, a radar ping and a neon chime, and each one plays when you tap it. With the beep, everything stays as it was, and most of the time you just hear the voice.
-- **Move everything on your phone**: The box with your next turn and the trip bar can be moved now too, just like the buttons. Drag them where you want them, make them bigger or smaller, and Reset puts everything back. It's in Settings > Screen layout > Move the buttons. Upright, sideways and unfolded: each keeps a layout of its own. On the vehicle's screen, Android Auto decides where these two go.
-- **Radar that's always up to date**: On the vehicle's screen, the radar now shows the newest picture while you drive. It renews itself, comes along on long trips and tells you how old it is. When you're parked, the last 50 minutes play as before.
-- **The arrow turns first**: In a corner, the arrow or the vehicle on the map can now turn first, and the map follows a moment later. It's off until you turn it on: Settings > Map > Arrow turns first. On the vehicle's screen it takes a phone with Android 14 or newer.
-- **Warnings without the voice**: Rather read them than hear them? For weather warnings, speed limit drops, sharp curves, crashes and traffic, low fuel and the spots you marked, you can now choose: Voice and screen, Screen only or Off. Each one is where it belongs, for example Settings > Weather radar > Weather warnings and Settings > Speed & cameras > Speed limit drops. Turns and camera warnings stay as they are.
-- **The next gas station, even if it's far**: Ask for gas within 5 miles where there is none, and NeonNav no longer leaves it at that. It tells you which station is the nearest and how far it is, and asks if you want to go there.
-- **Winter weather you can tell apart**: Snow, a winter mix, freezing rain and hail each have a look of their own now, day and night. Snow falls in soft flakes, with a real crystal now and then. A winter mix is short white streaks with flakes in between, hail is round white stones that bounce, and in freezing rain frost grows in from the edges of the map. By day the light map turns gray in heavy weather, so you can see it all. See it any time: Settings > Map > Preview the weather.
-- **A way without tolls**: When the fastest way has tolls, NeonNav now also shows you one without, if there's a good one, and how much longer it takes. You don't need a traffic key for it. Pick it, and the whole trip stays off toll roads, even after a missed turn.
-- **Your next turn, over the music**: When your music or another app fills the vehicle's screen, your next turn now comes up there right when the voice says it. A few seconds later the screen is yours again.
-- **Finds the right place**: Ask for a place by voice, and NeonNav gets the right one far more often: towns with a new name, streets with a number for a name, the nearest store of a chain, a food court. And when it isn't sure, it asks you before it sets off.
-- **Home is where you park**: Does your trip home end a few houses too early? If you park a little way from your saved Home, NeonNav offers to move it there. The same goes for Work and your other saved places. It only asks while you're standing still, and a no is a no.
-- **Talk the way you talk at home**: NeonNav understands much more everyday English from Britain, Ireland, Australia, New Zealand, India, South Africa and Singapore. "The nearest A&E" is a hospital in Britain, and a "garage" in South Africa is where you fill up. In Spanish it now knows many more everyday words from Spain and Latin America.
-- **Parking lots and side streets**: Out of a parking lot, on side streets and on the road beside a highway, NeonNav follows you better and jumps to the wrong street less often. High performance runs evenly now, and when your phone can't keep up, it takes a break by itself. And if the map on the vehicle's screen should ever stand still, it starts again by itself within seconds.
-- **You asked for it**: Buttons you put at the bottom of the vehicle's screen stay there during a trip, beside the arrival box. Day and night can follow the sun instead of your headlights: on the vehicle's screen, Settings > Map > Day or night map > By the sun. Pick one word for every roundabout in Settings > Voice & sounds > Word for roundabouts. In the US, distances are in feet up to a thousand. And at a red light, or with your phone's screen off, NeonNav has less to do, which is easier on the battery.
+- **The vehicle on the map signals before a turn**: Choose the pickup, the SUV or the sedan under Settings > Map > Arrow, and a small light on its back blinks before a turn or an exit, on the side you're going to. When you leave a roundabout, too. It goes by your route, not by your real turn signal, so see it as a reminder to use that one. On the vehicle's screen it takes a phone with Android 14 or newer. You can switch it off under Settings > Map > Turn signal.
+- **Where am I?**: A screen for the moment you need help and have to say where you are. It shows the road and which way you're heading, the nearest intersection (on a highway, the last exit and the next one), the nearest town, your exact coordinates and, in many countries, the emergency number. In Britain and Ireland, the grid reference as well. NeonNav can read out where you are, with the coordinates slowly, digit by digit. It works without a signal, too, with the map your phone already has. Just ask "Where am I?", or open it in Settings, or in the quick panel on your vehicle's screen. NeonNav never calls anybody by itself.
+- **Cities found as cities**: In Chicago, "Milwaukee" used to get you Milwaukee Avenue. Now it's the city. NeonNav looks for the town you mean, even when a street, a restaurant or a bus stop around you has the same name, whether you type it or say it. The names people use work, too: NYC, Vegas, NOLA. And when a part of your town shares its name with another town, like Georgetown in Washington, it asks first instead of just setting off.
+- **Other routes on your vehicle's screen**: While you drive, the other ways to get there used to show only on your phone, and only with a TomTom key of your own. Now they're on your vehicle's screen, too, with how many minutes longer or shorter they are. Right from the start you see the ones from the route card, until you've passed the spot where they turn off. With a key, NeonNav also looks for new ones every three minutes, as before. Tap one and then Yes to take it, or pick it under Routes in the quick panel.
+- **One voice for the whole trip**: If you use a voice pack of your own, you can now choose which voice says what the pack has no recording for, like the street names. Each pack remembers its own, so when you switch packs, both change. It can be one of NeonNav's voices or one from any speech app on your phone. Pick one that's close to the recordings, and it sounds like one voice all the way. Under Settings > Voice & sounds > Voice, tap your pack, then the line below it. If you don't choose one, everything stays as it was.
+- **A light map by day, your theme at night**: Do you like Moonlight, Midnight, Sunset or Synthwave, but want a bright map in daylight? Pick your theme under Settings > Map, and right below it turn on "Light map by day". When it gets dark, your theme comes back by itself.
+- **Which way you're heading**: The tag with the street's name now says your direction as well, like NW, on your phone and on your vehicle's screen. After a turn it waits a few seconds, so it doesn't jump back and forth.
+- **It asks before a long detour**: On a trip, "stop in Boulder" now offers you the town, not a café that only has Boulder in its name. When a stop you name is more than five minutes out of your way, NeonNav tells you how many and asks first. And when you set off with "Hey Google, navigate to ..." and the place is more than 400 km (250 miles) away, or it isn't clear which one you mean, you see the route card first and tap GO yourself.
+- **Say it in your own words**: "Petrol within 50 k's" means kilometers now, The Entrance in Australia keeps its "The", and "I don't want McDonald's" is a no, not a search for one. In ten other languages, NeonNav understands much more of what people really say, like "Vado a Siena", "Ohne Vignette nach Wien" or "Voy para Liberia".
+- **The radar says where it can't see**: There are places NeonNav's weather radar doesn't reach, like parts of inland Australia or the south of Costa Rica. It used to show a time over an empty map there, as if it were dry. Now it says: "Radar isn't available here yet".
+- **The way back stays free**: On the vehicle's screen, the note with your next turn could cover the way back while Settings, the quick panel or another list was open beside the map. It stays away there now. Android Auto shows your next turn at the top of the map anyway. New at the top of these lists: an X. It takes you straight back to the map, however deep you are in Settings.
+- **Smoother, and better in small windows**: On the vehicle's screen, the map could hesitate for a moment when a new GPS position came in. On a test drive with this version, that happened far less often. In split screen on your phone, the speed sign, the next turn and the trip bar no longer cover each other. And a rare error we ran into while moving the divider no longer closes NeonNav.
+- **Battery: one small step**: When you stand still, the map takes a break now (except with High performance). On two test drives, simulated on a computer, the processor had 0 to 5% less to do, so don't expect to notice it yet. If you use a TomTom key of your own, the traffic lines on the map are now fetched together instead of one by one. That should help more, but so far it's only worked out, not measured.
+- **Small things**: When a search finds several shops of one chain, the nearest ones now show their street, too, if the map knows it. Save a second place under a name you've used already, like Gym, and NeonNav asks before it moves the first one. In England, you hear about a flood warning even if you start your trip right inside it. And if you search with your own TomTom key, places you save now get the name and spot they have on the open map, because TomTom doesn't let apps keep its own. What you saved before stays exactly as it is.
 
-**Earlier:** 3.22: A steadier map, Live weather from the radar, Sharper radar, Directions at the right moment, Ask by voice, Midnight theme and camera signs, The vehicle's screen, Small things · 3.21: New voices, Just ask, Your own recordings, Fuel prices, Your word for it, The vehicle's screen, Small things, Nicer and lighter · 3.20.1: Pinch to zoom, Re-center · 3.20: Battery, Roundabouts, Camera warnings, Zoom, Nicer rain, Flood warnings in England, Screenshot button, Small things · 3.19: Settings in your vehicle, Cameras, Routes your way, Turns, New looks, UK weather warnings, Crashes and closures near you, Small things · 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
+**Earlier:** 3.24: Moonlight, a calm night map, Sunset on the map, Five sounds for cameras, Move everything on your phone, Radar that's always up to date, The arrow turns first, Warnings without the voice, The next gas station, even if it's far · 3.22: A steadier map, Live weather from the radar, Sharper radar, Directions at the right moment, Ask by voice, Midnight theme and camera signs, The vehicle's screen, Small things · 3.21: New voices, Just ask, Your own recordings, Fuel prices, Your word for it, The vehicle's screen, Small things, Nicer and lighter · 3.20.1: Pinch to zoom, Re-center · 3.20: Battery, Roundabouts, Camera warnings, Zoom, Nicer rain, Flood warnings in England, Screenshot button, Small things · 3.19: Settings in your vehicle, Cameras, Routes your way, Turns, New looks, UK weather warnings, Crashes and closures near you, Small things · 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
 
 ## Found a bug?
 
@@ -157,7 +156,7 @@ There's no account, and nothing is sent to the developer unless you send a bug r
 
 ## Make your own voice pack
 
-A voice pack is a ZIP (or TAR.GZ) file with a short sound for each phrase, as MP3, M4A, OGG or WAV. Record what you like and leave out what you don't: for everything that's missing, NeonNav's own voice steps in, and it adds the street names too. Then add it in **Settings → Voice & sounds → Voice → Add a voice pack**. Only use recordings you made yourself or are allowed to use. They stay on your phone.
+A voice pack is a ZIP (or TAR.GZ) file with a short sound for each phrase, as MP3, M4A, OGG or WAV. Record what you like and leave out what you don't: for everything that's missing, another voice steps in, and it says the street names too. Right under your pack you can choose which one, and each pack remembers its own. Then add it in **Settings → Voice & sounds → Voice → Add a voice pack**. Only use recordings you made yourself or are allowed to use. They stay on your phone.
 
 | Name of the file | What to say |
 |---|---|

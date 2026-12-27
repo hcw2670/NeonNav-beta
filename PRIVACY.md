@@ -8,7 +8,7 @@ This policy covers NeonNav from Google Play. The beta from this GitHub page has 
 
 NeonNav uses your phone's location to show where you are, give directions and reroute you. To plan routes and fetch map information, it sends locations (where you are, where you're going and points along the route; while you drive without a route also your last few positions and a point 3 to 20 km ahead on your road, for the speed limits there) to these services:
 
-- Stadia Maps: routes, speed limits, search and parking
+- Stadia Maps: routes, speed limits, search and parking. And if you search with your own TomTom key, the spot of a place you drive to or save, for its name and spot on the open map (TomTom doesn't let apps keep its own)
 - OpenFreeMap: map tiles
 - Amazon Web Services: pictures of the hills, looked up by map squares of about 5 km or bigger
 - Open-Meteo: weather at points along your route, the start and the destination included, and, with Live weather on, the current weather where you are, looked up by area (about 10 km across) about every 15 minutes, never by your exact position
@@ -74,7 +74,7 @@ The beta from this GitHub page has no ads and no purchases. Voices, Speaking to 
 **These get your exact location**
 
 - FOSSGIS (valhalla1.openstreetmap.de, routing.openstreetmap.de) and the OSRM project (router.project-osrm.org), free servers with OpenStreetMap data: where you are, where you're going and points along the route, for directions, lanes, traffic lights and speed limits. While you drive without a route, or where its speed limit isn't known, your last few positions and a point 3 to 20 km ahead on your road go there, for the names and speed limits of the road ahead: when you set off, turn off or get to the end of that stretch, and every few seconds while it isn't clear which road you're on
-- Photon by komoot: what you type or say in a search, and where you are so nearby places come first. Also a spot you pick on the map, your destination when you look for parking, and where you are when you set Home or Work on your phone while standing still, for the address of that spot
+- Photon by komoot: what you type or say in a search, and where you are so nearby places come first. Also a spot you pick on the map, your destination when you look for parking, and where you are when you set Home or Work on your phone while standing still, for the address of that spot. And if you search with your own TomTom key, the spot of a place you drive to or save, for its name and spot on the open map (TomTom doesn't let apps keep its own)
 - Open-Meteo: points along your route, the start and the destination included, for the weather there
 - US National Weather Service: points along your route in the US, for weather alerts
 - TomTom, only if you add your own TomTom key: where you are, where you're going and your route (without a route also a point 3 to 20 km ahead on your road), for traffic, parking, stops on the way (and what you look for there) and speed limits. Also what you type or say in the main search, unless you switch that off
