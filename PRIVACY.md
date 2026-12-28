@@ -1,6 +1,6 @@
 # NeonNav privacy policy
 
-Effective December 26, 2026. Contact: neonnavsupport@gmail.com
+Effective December 28, 2026. Contact: neonnavsupport@gmail.com
 
 This policy covers NeonNav from Google Play. The beta from this GitHub page has no ads and no purchases and uses other services: see [The beta version](#the-beta-version). NeonNav is a navigation app for phones and Android Auto. There's no account, and NeonNav has no servers of its own that store information about you.
 
@@ -44,6 +44,8 @@ NeonNav uses the microphone only after you tap its microphone button, until you'
 ## Kept on your phone
 
 Your settings, saved places, recent destinations, parking spot, the place where you parked when that's 50 to 400 meters from a saved place you had driven to (so NeonNav can offer to move the saved place there; it's dropped once you've answered, or after about two weeks) and the saved places you said no for, the spots you mark on the road, drives you record in Settings → Performance (they leave your phone only when you share them yourself), the name and number of the person you pick for arrival texts, a speed camera file you add, screenshots you take with NeonNav's own button (each has the place, time, direction and speed in it, so sharing one shares those too), downloaded voices, voice recordings you add and offline maps are kept on your phone. If Android's own backup is switched on, your phone can also keep a copy in your own Google account, except of the screenshots and voice recordings. Uninstalling NeonNav or clearing its data deletes them from your phone. Screenshots you save to your phone's gallery are ordinary pictures there: other apps and your photo backup can see them, and they stay when you uninstall NeonNav.
+
+The roads you drive without a destination, with their names, speed limits and the day, but not the time, are remembered on your phone for seven days, so NeonNav has to look up less on roads you drive often. They're never sent anywhere and never part of a backup. After seven days they're no longer used, and they're deleted the next time you open NeonNav. You can delete them sooner with "Clear cache" in your phone's settings for NeonNav.
 
 If you allow it, NeonNav reads your vehicle's speed and its fuel or battery level through Android Auto. They're only used on your phone.
 
