@@ -29,11 +29,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.26**
+**Latest version: 3.26.1**
 
 ## Download
 
-**[Download NeonNav-3.26.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.apk)**
+**[Download NeonNav-3.26.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.1.apk)**
 
 This page always has the newest version.
 
@@ -55,7 +55,7 @@ This page always has the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.26.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.26.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.1.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -75,7 +75,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.26.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.26.1.apk` (usually in Downloads).
 2. Tap **Install NeonNav for Android Auto** and confirm. Careful: **Install UnknownAuto for Android Auto** installs UnknownAuto itself, not NeonNav.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -107,7 +107,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install NeonNav for Android Auto** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.26.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.26.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.1.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -122,7 +122,11 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.26
+## What's new in 3.26.1
+
+- **Your trip waits while you get gas**: In some vehicles, switching the vehicle off ended your trip right away. Now it waits on your phone, quietly, and goes on by itself when you're back and Android Auto is on again.
+
+**New in 3.26, earlier the same day:**
 
 - **Your own two buttons on the vehicle's screen**: The two buttons next to the menu button are yours to choose now. The weather radar and the microphone are still there to start with; swap either one for something you use more. They stay in place, on a trip and without one.
 - **The first tap only wakes the buttons**: Android Auto can hide its buttons after a few seconds, and the tap that brought them back could open a shop you never meant to open. Now that tap only brings the buttons back, and the next one counts for the map. If you liked it better before, you can switch it off.
