@@ -29,11 +29,11 @@
 
 **Already have NeonNav?** See [how to update](#updating) (about 2 minutes).
 
-**Latest version: 3.26.1**
+**Latest version: 3.27**
 
 ## Download
 
-**[Download NeonNav-3.26.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.1.apk)**
+**[Download NeonNav-3.27.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.27.apk)**
 
 This page always has the newest version.
 
@@ -55,7 +55,7 @@ This page always has the newest version.
 Do these steps once, in order. Check [what you need](#download) first. Prefer more detail? The **[easy install guide](INSTALL.md)** has the same steps with checkpoints and an error-by-error fix list.
 
 ### 1. Download NeonNav
-On your phone, tap **[Download NeonNav-3.26.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.1.apk)**. Don't tap the file to install it yet.
+On your phone, tap **[Download NeonNav-3.27.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.27.apk)**. Don't tap the file to install it yet.
 
 ### 2. Get UnknownAuto
 UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?](#why-the-extra-apps) above).
@@ -75,7 +75,7 @@ UnknownAuto installs NeonNav so Android Auto shows it (see [Why the extra apps?]
 7. Go back to Shizuku and tap **Start**. You're done when it says Shizuku is running.
 
 ### 4. Install NeonNav with UnknownAuto
-1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.26.1.apk` (usually in Downloads).
+1. In UnknownAuto, tap **Load APK or XAPK…** and pick `NeonNav-3.27.apk` (usually in Downloads).
 2. Tap **Install NeonNav for Android Auto** and confirm. Careful: **Install UnknownAuto for Android Auto** installs UnknownAuto itself, not NeonNav.
 3. If Play Protect asks, tap **More details → Install without scanning**.
 4. You want the green **✔** banner.
@@ -107,7 +107,7 @@ Already set up? Your settings and saved places stay.
 2. **Restarted your phone since your last install?** Open Shizuku and tap **Start** first (turn on **Wireless debugging** if it asks). No new pairing code needed.
 3. **In UnknownAuto, tap Install NeonNav for Android Auto** and look for the green ✔. Then open NeonNav: a **What's new** window shows what changed.
 
-**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.26.1.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.26.1.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
+**Updating from 3.13.2 or older, or prefer to do it by hand?** Download **[NeonNav-3.27.apk](https://github.com/hcw2670/NeonNav-beta/raw/main/NeonNav-3.27.apk)**, then in UnknownAuto tap **Load APK or XAPK…** and pick the file with the newest version number.
 
 > **Don't install updates by tapping the downloaded file.** Android Auto would hide NeonNav again. If that happens, install the same file through UnknownAuto and it comes right back.
 
@@ -122,24 +122,16 @@ Already set up? Your settings and saved places stay.
 - **Install fails:** uninstall the old NeonNav first (this resets its settings), then install again through UnknownAuto.
 - **The download link opens a page instead of downloading:** press and hold the link and choose **Download link**, or open it in Chrome.
 
-## What's new in 3.26.1
+## What's new in 3.27
 
-- **Your trip waits while you get gas**: In some vehicles, switching the vehicle off ended your trip right away. Now it waits on your phone, quietly, and goes on by itself when you're back and Android Auto is on again.
+- **The map comes back by itself**: After a spot without signal, the map and its traffic colors fill back in by themselves. Until now, a piece could stay empty.
+- **What you search for shows up faster**: Places appear in the list as soon as they're found while you type. If there's a town with that name, it joins at the top a moment later, and never while your finger is on the list.
+- **Clearer names**: The button for your parked vehicle says "Parked", the Black theme says that it saves battery, and a few settings say what they do in plainer words.
+- **Long street names**: A long street name on the map is no longer cut off when there's room for all of it, and it gets out of the speed sign's way right away.
+- **Quiet in the store**: Walk across a parking lot or into a store with NeonNav open on your phone, and it stays quiet now. It speaks again once you drive on.
+- **Better Polish directions**: When a name could be a street or a town, NeonNav asks first which one you mean.
 
-**New in 3.26, earlier the same day:**
-
-- **Your own two buttons on the vehicle's screen**: The two buttons next to the menu button are yours to choose now. The weather radar and the microphone are still there to start with; swap either one for something you use more. They stay in place, on a trip and without one.
-- **The first tap only wakes the buttons**: Android Auto can hide its buttons after a few seconds, and the tap that brought them back could open a shop you never meant to open. Now that tap only brings the buttons back, and the next one counts for the map. If you liked it better before, you can switch it off.
-- **Better speed camera warnings**: A new camera list, with red-light cameras, speed cameras and average speed checks told apart better, and fewer cameras announced twice. Average speed checks are now announced before they start, so you have time to slow down. Thanks to Mike for the help with the list.
-- **Speed sign, your way**: Choose how far over the limit you are when the speed sign lights up, or have it light up right away. It can also light up in your app color instead of red.
-- **Tilt the map less**: Map angle has three steps: Normal, Flatter and Flattest. Flatter looks more like a paper map, on your phone and on your vehicle's screen.
-- **More map while you drive**: On your phone, END and PAUSE can hide by themselves while you're driving. A tap brings them back, and that tap can't end your trip by accident. It's off until you switch it on.
-- **"Where am I?" is more exact**: On a trip it now names the road you're on right now. Without one, it no longer names a road when your position is too rough to be sure. On your vehicle's screen it stays open while you're stopped, even without GPS.
-- **Better directions and city search**: "Turn right at the light" is no longer said when the light was at the turn just before. And when you ask for a city, such as Izmir or Thessaloniki, the trip goes to the city, not to a street or a snack bar named after it. If the signal is too weak to look up the city, NeonNav asks before it sets off.
-- **Turn your phone either way**: If you moved cards or buttons yourself and hold your phone sideways, they now go to the edge whichever side the camera is on. Your phone's clock and battery are also easy to read on the daytime map now. And while you type, the list of places no longer hides behind the keyboard.
-- **Clearer buttons, and smaller things**: The menu button on your vehicle's screen is three lines now, and the weather radar's is a rain cloud. Without GPS, your speed becomes a dash after five seconds instead of staying at the last number. Without a destination, NeonNav remembers the roads you've driven for seven days, on your phone only, and looks things up much less often. Voice packs and camera files in some ZIP files looked empty to NeonNav; they can be read now.
-
-**Earlier:** 3.25 to 3.25.2: The vehicle on the map signals before a turn, Where am I?, Cities found as cities, Other routes on your vehicle's screen, One voice for the whole trip, A light map by day, your theme at night, Which way you're heading, It asks before a long detour, Say it in your own words, The radar says where it can't see, The way back stays free, Smoother, and better in small windows, Battery: one small step, Small things · 3.24: Moonlight, a calm night map, Sunset on the map, Five sounds for cameras, Move everything on your phone, Radar that's always up to date, The arrow turns first, Warnings without the voice, The next gas station, even if it's far · 3.22: A steadier map, Live weather from the radar, Sharper radar, Directions at the right moment, Ask by voice, Midnight theme and camera signs, The vehicle's screen, Small things · 3.21: New voices, Just ask, Your own recordings, Fuel prices, Your word for it, The vehicle's screen, Small things, Nicer and lighter · 3.20.1: Pinch to zoom, Re-center · 3.20: Battery, Roundabouts, Camera warnings, Zoom, Nicer rain, Flood warnings in England, Screenshot button, Small things · 3.19: Settings in your vehicle, Cameras, Routes your way, Turns, New looks, UK weather warnings, Crashes and closures near you, Small things · 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
+**Earlier:** 3.26 and 3.26.1: Your trip waits while you get gas, Your own two buttons on the vehicle's screen, The first tap only wakes the buttons, Better speed camera warnings, Speed sign, your way, Tilt the map less, More map while you drive, "Where am I?" is more exact, Better directions and city search, Turn your phone either way, Clearer buttons, and smaller things · 3.25 to 3.25.2: The vehicle on the map signals before a turn, Where am I?, Cities found as cities, Other routes on your vehicle's screen, One voice for the whole trip, A light map by day, your theme at night, Which way you're heading, It asks before a long detour, Say it in your own words, The radar says where it can't see, The way back stays free, Smoother, and better in small windows, Battery: one small step, Small things · 3.24: Moonlight, a calm night map, Sunset on the map, Five sounds for cameras, Move everything on your phone, Radar that's always up to date, The arrow turns first, Warnings without the voice, The next gas station, even if it's far · 3.22: A steadier map, Live weather from the radar, Sharper radar, Directions at the right moment, Ask by voice, Midnight theme and camera signs, The vehicle's screen, Small things · 3.21: New voices, Just ask, Your own recordings, Fuel prices, Your word for it, The vehicle's screen, Small things, Nicer and lighter · 3.20.1: Pinch to zoom, Re-center · 3.20: Battery, Roundabouts, Camera warnings, Zoom, Nicer rain, Flood warnings in England, Screenshot button, Small things · 3.19: Settings in your vehicle, Cameras, Routes your way, Turns, New looks, UK weather warnings, Crashes and closures near you, Small things · 3.18: Your own screen layout, Speed cameras, Speed sign, Vehicle screen, Small things · 3.17: Tap a business, More to mark on the road, Zoom, A livelier map, 3D vehicles, Smaller speed sign, Phone held sideways, Clearer street names · 3.16: Sedan, SUV or pickup, EV mode, Clearer exits, Better store search · 3.15.2: Smoother, quicker arrow, Smooth in busy cities, Easier street names, Weather on the vehicle screen, Easier updates, Speed sign on tablets · 3.15.1: Live weather shows light rain, Preview the weather · 3.15: Live weather, New Settings, Search settings, Easier traffic key, Eight new languages, Voice on time, Cooler on long drives · 3.14.5: Cruise on and off in one tap · 3.14.4: Crash fix, Stops on the way, Faster rerouting · 3.14.3: Other routes while you drive · 3.14.2: Easier on your battery, Better on foot · 3.14.1: Stays on your part of the route, Home and Work buttons, New in Settings · 3.14: Now in German and Hungarian, Updates in one tap, A living sky in cruise, Grass in parks and lawns, Tidier map · 3.13.2: Speed sign stays clear of the arrow, Easier-to-see arrow, Cruise looks more like a driving game · 3.13.1: Demo cruise
 
 ## Found a bug?
 
